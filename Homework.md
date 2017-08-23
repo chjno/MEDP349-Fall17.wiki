@@ -17,4 +17,4 @@
   - [Create a Github Issue](https://help.github.com/articles/creating-an-issue/) in the Issues section of this repository for each question you have and try to answer other questions posted by your peers.
 
 ### Your Homework
-* Chino -- [reading response](https://github.com/chjno/medp349-fall17/wiki/Week-1-Response), [sk8er boi](http://alpha.editor.p5js.org/chjno/sketches/B16qHtquZ)
+* Chino -- [reading response](https://github.com/chjno/medp349-fall17/wiki/%5BChino%5D-Week-1-Response), [sk8er boi](http://alpha.editor.p5js.org/chjno/sketches/B16qHtquZ)
