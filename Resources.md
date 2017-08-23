@@ -1,0 +1,15 @@
+# p5.js
+* [p5.js reference](https://p5js.org/reference/)
+* [p5.js Video Tutorials with Dan Shiffman](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+
+# Arduino
+* [Arduino.cc](https://www.arduino.cc/) - Arduino documentation, tutorials, forum, inspiration, etc.
+* [ITP Physical Computing Syllabus](https://itp.nyu.edu/physcomp/)
+
+# Supplies
+* Online
+  * [Adafruit](https://www.adafruit.com/), [Sparkfun](https://www.sparkfun.com/) - DIY electronics, tutorials, etc.
+  * [Digikey](https://www.digikey.com/) - Wholesale electronic parts
+* Physical Stores
+  * [Tinkersphere](http://tinkersphere.com/) - DIY electronics
+  * [The Container Store](https://www.containerstore.com/welcome.htm) - Cheap enclosures for electronics projects
