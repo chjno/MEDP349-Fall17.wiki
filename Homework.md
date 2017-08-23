@@ -1,3 +1,5 @@
+# [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines)
+
 ## Week 1
 * READ
   - TBD
