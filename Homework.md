@@ -8,7 +8,7 @@
 
 * BUY
   - Arduino Starter Kit
-    - We won't need these for the first few weeks but if ordering online, shipping could take a while
+    - We won't need these for the first few weeks but don't leave this till the last minute. If ordering, shipping could take a while.
 
 * DO
   - Create a [Github Account](https://github.com/). You'll need it to edit this page.
