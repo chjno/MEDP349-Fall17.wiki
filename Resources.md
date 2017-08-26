@@ -13,3 +13,6 @@
 * Physical Stores
   * [Tinkersphere](http://tinkersphere.com/) - DIY electronics
   * [The Container Store](https://www.containerstore.com/welcome.htm) - Cheap enclosures for electronics projects
+
+# Miscellaneous
+* [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) - For formatting Github posts & comments
