@@ -10,9 +10,10 @@
 * Online
   * [Adafruit](https://www.adafruit.com/), [Sparkfun](https://www.sparkfun.com/) - DIY electronics, tutorials, etc.
   * [Digikey](https://www.digikey.com/) - Wholesale electronic parts
-* Physical Stores
+* Local
   * [Tinkersphere](http://tinkersphere.com/) - DIY electronics
   * [The Container Store](https://www.containerstore.com/welcome.htm) - Cheap enclosures for electronics projects
+  * [The Home Depot](http://www.homedepot.com/) - Tools, hardware, materials, etc.
 
 # Miscellaneous
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) - For formatting Github posts & comments
