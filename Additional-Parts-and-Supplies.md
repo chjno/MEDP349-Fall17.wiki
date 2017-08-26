@@ -1,4 +1,4 @@
-**Here are some parts and tools that might prove helpful in your work. I have linked to samples for many of these but feel free to do your own research. You can find a list of online and local suppliers [[here|Resources]].**
+**Here are some parts and supplies that might prove helpful in your work. I have linked to samples for many of these but feel free to do your own research. You can find a list of online and local suppliers [[here|Resources]].**
 
 Item | Notes
 ---|---
