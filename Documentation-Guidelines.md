@@ -3,7 +3,7 @@ Keeping good documentation of your work is one of the most useful and underappre
 ### The Final Product
 
 * What is it? What does it do?
-  * Include photos and videos. If it's interactive, show the interaction with a video.
+  * Include photos, videos, screen captures, etc.. If it's interactive, show the interaction with a video.
 * Include technical diagrams, code snippets, etc.
 * Code should be well-commented.
 
