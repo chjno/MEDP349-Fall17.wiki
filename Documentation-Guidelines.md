@@ -24,3 +24,10 @@ Here are some documentation guidelines to keep in mind.
 * What still needs to be done?
 * What you would do differently?
 * Future directions
+
+# Adding Your Images to a Github Wiki post
+1. If you haven't already, [create a Github repository](https://help.github.com/articles/create-a-repo/) for your coursework.
+2. [Upload your images to your Github repository](https://help.github.com/articles/adding-a-file-to-a-repository/).
+3. [Embed your image in your post](https://help.github.com/articles/adding-images-to-wikis/).
+
+*Videos cannot be embedded in the Github wiki so upload your video to a site like Vimeo or YouTube and include a link to your video in your post.
