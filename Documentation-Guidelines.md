@@ -1,6 +1,6 @@
 Keeping good documentation of your work is one of the most useful and under appreciated skills. Good documentation paints a clear and full picture of your work - the final product is just as important as the process you took to create it. Documentation is helpful for bringing attention to your work and sharing how you made something, but it's also important for helping you to retrace your steps and remember what you did when you revisit the project months or years later. This is especially important for physical work.
 
-Here are some good things to include in your documentation.
+Here are some documentation guidelines to keep in mind.
 
 ### The Final Product
 
