@@ -8,7 +8,7 @@
 
 * BUY
   * We won't need these for the first few weeks but don't leave this till the last minute. If ordering, shipping could take a while.
-    * Arduino Starter Kit
+    * Arduino Kit
     * 9V battery
 
 * DO
