@@ -7,9 +7,9 @@
   * (**Optional**) Watch [p5.js Tutorials 1.3 and 1.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) or Read [Learning Processing, Ch. 1](http://sites.cofa.unsw.edu.au/~z9270907/processing/documents/Learning%20Processing%20A%20Beginner's%20Guide%20to%20Programming%20lession1.pdf) (keep in mind there may be slight differences between Processing and p5.js if reading the book)
 
 * BUY
-  * Arduino Starter Kit
-  * 9V battery
-    * We won't need these for the first few weeks but don't leave this till the last minute. If ordering, shipping could take a while.
+  * We won't need these for the first few weeks but don't leave this till the last minute. If ordering, shipping could take a while.
+    * Arduino Starter Kit
+    * 9V battery
 
 * DO
   * Create a [Github Account](https://github.com/). You'll need it to edit this page.
