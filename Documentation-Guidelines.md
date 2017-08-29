@@ -1,4 +1,6 @@
-Keeping good documentation of your work is one of the most useful and underappreciated skills. Good documentation paints a clear and full picture of your work - the final product is just as important as the process you took to create it. Documentation is helpful for bringing attention to your work and sharing how you made something, but it's also important for helping you to retrace your steps and remember what you did when you revisit the project months or years later. This is especially important for physical work. Here are some good things to include in your documentation.
+Keeping good documentation of your work is one of the most useful and under appreciated skills. Good documentation paints a clear and full picture of your work - the final product is just as important as the process you took to create it. Documentation is helpful for bringing attention to your work and sharing how you made something, but it's also important for helping you to retrace your steps and remember what you did when you revisit the project months or years later. This is especially important for physical work.
+
+Here are some good things to include in your documentation.
 
 ### The Final Product
 
@@ -11,6 +13,7 @@ Keeping good documentation of your work is one of the most useful and underappre
 
 * Document your project as you go, from start to finish.
   * Take plenty of notes, sketches, photos, videos, etc. and hold onto them. You can always trash them later but it's much harder to do these things after the fact.
+  * Do this as soon as you have working prototypes to make it easy to backtrack if something stops working. Don't be the one saying, "It was working yesterday!" when you get to class and your project stops working - if you've been diligent about documentation, at least you'll have something to show for all your hard work.
 * Early sketches, prototypes, etc. are great to look back on and provide depth to your project.
 * Show the tools and materials you used.
 * Discuss challenges, design decisions, epiphanies, etc.
