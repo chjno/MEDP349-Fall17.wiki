@@ -12,7 +12,7 @@ Here are some documentation guidelines to keep in mind.
 ### Process
 
 * Document your project as you go, from start to finish.
-  * Take plenty of notes, sketches, photos, videos, etc. and hold onto them. You can always trash them later but it's much harder to do these things after the fact.
+  * Take plenty of notes, sketches, photos, videos, screen captures, etc. and hold onto them. You can always trash them later but it's much harder to do these things after the fact.
   * Do this as soon as you have working prototypes to make it easy to backtrack if something stops working. Don't be the one saying, "It was working yesterday!" when you get to class and your project stops working - if you've been diligent about documentation, at least you'll have something to show for all your hard work.
 * Early sketches, prototypes, etc. are great to look back on and provide depth to your project.
 * Show the tools and materials you used.
