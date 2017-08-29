@@ -17,7 +17,9 @@ USB flash drive | To save your work if using the lab computers.
 [Perf boards](https://www.amazon.com/Adafruit-Perma-Proto-Half-sized-Breadboard-PCB/dp/B00SK8QR8S/ref=sr_1_5?ie=UTF8&qid=1503792034&sr=8-5&keywords=perf+board) | Breadboards you can solder to
 [Soldering iron](https://www.amazon.com/Weller-WLC100-40-Watt-Soldering-Station/dp/B000AS28UC/ref=sr_1_7?s=hi&ie=UTF8&qid=1503782438&sr=1-7&keywords=soldering+iron) | 
 [Solder](https://www.amazon.com/dp/B01N1X2MKV/ref=twister_B06XBT2JF4?_encoding=UTF8&psc=1) | You can buy solder with lead or without. Lead is easier to work with but potentially hazardous to your health. 0.031"/0.8mm is a good diameter.
-[Helping hand](https://www.amazon.com/SE-MZ101B-Helping-Magnifying-Glass/dp/B000RB38X8/ref=sr_1_4?ie=UTF8&qid=1503436251&sr=8-4&keywords=third+hand) | For holding components in place while you solder.
+[Solder sucker](https://www.amazon.com/Electronix-Express-060820-Solder-Desoldering/dp/B00L2HRW92/ref=sr_1_4?ie=UTF8&qid=1504029524&sr=8-4&keywords=solder+sucker) | For removing solder.
+[Helping hand](https://www.amazon.com/SE-MZ101B-Helping-Magnifying-Glass/dp/B000RB38X8/ref=sr_1_4?ie=UTF8&qid=1503436251&sr=8-4&keywords=third+hand) | For holding components while you solder.
+[Circuit board holder](https://www.amazon.com/Aven-17010-Adjustable-Circuit-Holder/dp/B00Q2TTQEE/ref=sr_1_4?ie=UTF8&qid=1504029655&sr=8-4&keywords=solder+board+holder) | For holding circuit boards while you solder.
 [Glue gun](https://www.amazon.com/CCbetter-Temperature-Melting-Flexible-Projects/dp/B01178RVI2/ref=sr_1_4?ie=UTF8&qid=1503784217&sr=8-4&keywords=glue+gun) | For gluing things.
 [Gaffer tape](https://www.amazon.com/Premium-Gaffer-GafferPower-Available-Multiple/dp/B00GZE3UJ8/ref=sr_1_3?ie=UTF8&qid=1503784340&sr=8-3&keywords=gaffer+tape) | Or any strong tape. For taping things.
 [Small parts organizer](http://www.homedepot.com/p/Husky-14-in-15-Compartment-Bin-Small-Parts-Organizer-83053N13/204536846) | For keeping your small parts organized.
