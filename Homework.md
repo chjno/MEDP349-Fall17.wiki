@@ -3,7 +3,7 @@
 ## Week 1
 * READ/WATCH
   * Dunne & Raby, ["Design Noir"](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf), Section 01
-    * [Add a new page to this wiki](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/), include your name in the title ([example](https://github.com/chjno/medp349-fall17/wiki/%5BChino%5D-Week-1-Response)) and post a response to the reading, about 4-5 paragraphs long. This is not a formal essay so feel free to be creative and address the parts of the reading that speak to you. Add a link to your response below by editing this page.
+    * [Add a new page to this wiki](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/), include your name in the title ([example](https://github.com/chjno/medp349-fall17/wiki/%5BChino%5D-Week-1-Response)) and post a response to the reading, about 3-5 paragraphs long. This is not a formal essay so feel free to be creative and address the parts of the reading that speak to you. Add a link to your response below by editing this page.
   * (**Optional**) Watch [p5.js Tutorials 1.3 and 1.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) or Read [Learning Processing, Ch. 1](http://sites.cofa.unsw.edu.au/~z9270907/processing/documents/Learning%20Processing%20A%20Beginner's%20Guide%20to%20Programming%20lession1.pdf) (keep in mind there may be slight differences between Processing and p5.js if reading the book)
 
 * BUY
