@@ -1,3 +1,3 @@
-[Homework](https://github.com/chjno/medp349-fall17/wiki/Homework)
+Welcome to the class wiki.
 
-[Resources](https://github.com/chjno/medp349-fall17/wiki/Resources)
+This is where you will post your homework each week. Additional resources will also be shared here.
