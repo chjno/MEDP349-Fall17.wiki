@@ -15,7 +15,7 @@
   * Create a [Github Account](https://github.com/). You'll need it to edit this page.
   * [Watch this repository](https://help.github.com/articles/watching-repositories/) to make sure you receive notifications for new [Issues](https://help.github.com/articles/about-issues/), which we'll be using as a discussion/help forum. Click the watch button at the top right of this page and select "watching."
 ![watch](https://help.github.com/assets/images/help/repository/repo-actions-watch.png)
-  * Create a self-portrait in [p5.js](http://alpha.editor.p5js.org/) using [2D primitive shapes](https://p5js.org/reference/#group-Shape) and [basic color functions](https://p5js.org/reference/#group-Color). You are welcome to be loose in your interpretation of "self-portrait." Add a link to your sketch below by editing this page.
+  * Create a self-portrait in [p5.js](http://alpha.editor.p5js.org/) using [2D primitive shapes](https://p5js.org/reference/#group-Shape) - `point(), line(), ellipse(), arc(), triangle(), rect(), quad()` - and [basic color functions](https://p5js.org/reference/#group-Color) - `background(), fill(), noFill(), stroke(), noStroke(), strokeWeight()`. You are welcome to be loose in your interpretation of "self-portrait." Add a link to your sketch below by editing this page.
   * [Create a Github Issue](https://help.github.com/articles/creating-an-issue/) in the Issues section of this repository for each question you have about the homework and try to answer other questions posted by your peers. You are also highly encouraged to start a conversation about anything related to the class in the Issues section.
 
 ### Your Homework
