@@ -7,9 +7,10 @@
   * (**Optional**) Watch [p5.js Tutorials 1.3 and 1.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) or Read [Learning Processing, Ch. 1](http://sites.cofa.unsw.edu.au/~z9270907/processing/documents/Learning%20Processing%20A%20Beginner's%20Guide%20to%20Programming%20lession1.pdf) (keep in mind there may be slight differences between Processing and p5.js if reading the book)
 
 * BUY
-  * We won't need these for the first few weeks but don't leave this till the last minute. If ordering, shipping could take a while.
-    * Arduino Kit
+  * We won't need these until week 4 (9/27) but don't leave this to the last minute. If ordering, shipping could take a while.
+    * [Arduino Starter Kit](https://www.amazon.com/Arduino-Starter-Kit-English-Official/dp/B009UKZV0A) (recommended) or ARDX Arduino Kit ([online](https://www.adafruit.com/product/170) or [local](http://tinkersphere.com/boards/1443-ardx-arduino-kit-nyc.html))
     * 9V battery
+    * [Wires with alligator clips](https://www.amazon.com/SE-TL10-10-Piece-Alligator-Clips/dp/B0002KRABU/ref=sr_1_1?ie=UTF8&qid=1503435680&sr=8-1&keywords=alligator+clip+wires)
 
 * DO
   * Create a [Github Account](https://github.com/). You'll need it to edit this page.
