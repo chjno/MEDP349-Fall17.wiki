@@ -20,4 +20,5 @@
   * [Create a Github Issue](https://help.github.com/articles/creating-an-issue/) in the Issues section of this repository for each question you have about the homework and try to answer other questions posted by your peers. You are also highly encouraged to start a conversation about anything related to the class in the Issues section.
 
 ### Your Homework
-* Chino -- [reading response](https://github.com/chjno/medp349-fall17/wiki/%5BChino%5D-Week-1-Response), [sk8er boi](http://alpha.editor.p5js.org/chjno/sketches/B16qHtquZ), [AlexP_selfie](http://alpha.editor.p5js.org/a.pitre/sketches/r1Nh2PVKb)[/Fullscreen](http://alpha.editor.p5js.org/full/r1Nh2PVKb),
+* Chino -- [reading response](https://github.com/chjno/medp349-fall17/wiki/%5BChino%5D-Week-1-Response), [sk8er boi](http://alpha.editor.p5js.org/chjno/sketches/B16qHtquZ)
+* Alex -- [AlexP_selfie](http://alpha.editor.p5js.org/a.pitre/sketches/r1Nh2PVKb)[/Fullscreen](http://alpha.editor.p5js.org/full/r1Nh2PVKb)
