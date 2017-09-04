@@ -24,3 +24,4 @@
 * Alex -- [AlexP_selfie](http://alpha.editor.p5js.org/a.pitre/sketches/r1Nh2PVKb)[/Fullscreen](http://alpha.editor.p5js.org/full/r1Nh2PVKb)
 * Stephanie -- [bunny_selfPortrait](https://alpha.editor.p5js.org/stephanielha/sketches/HkDwsejYZ)[/Fullscreen](https://alpha.editor.p5js.org/full/HkDwsejYZ)
 * Michelle--[Michelle_selfie](http://alpha.editor.p5js.org/full/rkHI1viY-)
+* Harris -- [Harris_selfPortrait] (https://alpha.editor.p5js.org/Harris2.0/sketches/r1Z4IwsFW)[/Fullscreen](https://alpha.editor.p5js.org/full/r1Z4IwsFW)
