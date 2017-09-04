@@ -22,3 +22,4 @@
 ### Your Homework
 * Chino -- [reading response](https://github.com/chjno/medp349-fall17/wiki/%5BChino%5D-Week-1-Response), [sk8er boi](http://alpha.editor.p5js.org/chjno/sketches/B16qHtquZ)
 * Alex -- [AlexP_selfie](http://alpha.editor.p5js.org/a.pitre/sketches/r1Nh2PVKb)[/Fullscreen](http://alpha.editor.p5js.org/full/r1Nh2PVKb)
+* Stephanie -- [bunny_selfPortrait](https://alpha.editor.p5js.org/stephanielha/sketches/HkDwsejYZ)[/Fullscreen](https://alpha.editor.p5js.org/full/HkDwsejYZ)
