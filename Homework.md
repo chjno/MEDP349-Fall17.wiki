@@ -27,3 +27,4 @@
 * Harris -- [Harris_selfPortrait](https://alpha.editor.p5js.org/Harris2.0/sketches/r1Z4IwsFW)
 * Beatrice -- [reading response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BBeatrice%5D-Week-1-Response), [self portrait](https://alpha.editor.p5js.org/bviri/sketches/HyIVHvVKZ) 
 * Monica -- [Self-Portrait](http://alpha.editor.p5js.org/full/SyvNsDEKW) / [Week 1 Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BMonica%5D-Week-1-Response)
+* Paige -- [reading response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BPaige%5D-Week-1-Reading-Response), [self portrait](http://alpha.editor.p5js.org/full/S1Os46nY-)
