@@ -21,9 +21,9 @@
 
 ### Your Homework
 * Chino -- [reading response](https://github.com/chjno/medp349-fall17/wiki/%5BChino%5D-Week-1-Response), [sk8er boi](http://alpha.editor.p5js.org/chjno/sketches/B16qHtquZ)
-* Alex -- [AlexP_selfie](http://alpha.editor.p5js.org/a.pitre/sketches/r1Nh2PVKb)[/Fullscreen](http://alpha.editor.p5js.org/full/r1Nh2PVKb)
+* Alex -- [AlexP_selfie](http://alpha.editor.p5js.org/a.pitre/sketches/r1Nh2PVKb)[/Fullscreen](http://alpha.editor.p5js.org/full/r1Nh2PVKb), [reading response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BAlex%5D-Week-1-Response)
 * Stephanie -- [bunny_selfPortrait](https://alpha.editor.p5js.org/stephanielha/sketches/HkDwsejYZ)[/Fullscreen](https://alpha.editor.p5js.org/full/HkDwsejYZ), [reading response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BStephanie%5D-Week-1-Response)
-* Michelle--[Michelle_selfie](http://alpha.editor.p5js.org/full/rkHI1viY-)
+* Michelle--[Michelle_selfie](http://alpha.editor.p5js.org/full/rkHI1viY-), [reading response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BMichelle%5D-Week-1-Response)
 * Harris -- [Harris_selfPortrait](https://alpha.editor.p5js.org/Harris2.0/sketches/r1Z4IwsFW)
 * Beatrice -- [reading response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BBeatrice%5D-Week-1-Response), [self portrait](https://alpha.editor.p5js.org/bviri/sketches/HyIVHvVKZ) 
 * Monica -- [Self-Portrait](http://alpha.editor.p5js.org/full/SyvNsDEKW) / [Week 1 Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BMonica%5D-Week-1-Response)
