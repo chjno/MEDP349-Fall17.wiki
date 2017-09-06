@@ -29,3 +29,4 @@
 * Monica -- [Self-Portrait](http://alpha.editor.p5js.org/full/SyvNsDEKW) / [Week 1 Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BMonica%5D-Week-1-Response)
 * Paige -- [reading response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BPaige%5D-Week-1-Reading-Response), [self portrait](http://alpha.editor.p5js.org/full/S1Os46nY-)
 * James -- [self portrait](https://alpha.editor.p5js.org/full/rkw9oAhYb)
+* Emily -- [self portrait](http://alpha.editor.p5js.org/emilyjacob/sketches/r17Mav4FW)
