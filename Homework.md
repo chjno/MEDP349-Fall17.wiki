@@ -1,5 +1,30 @@
 # [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines)
 
+## Week 2
+* READ/EXPLORE
+  * Casey Reas, [{Software} Structures](https://whitney.org/Exhibitions/Artport/Commissions/SoftwareStructures), [map](http://artport.whitney.org/commissions/softwarestructures2016/map.html), [text](http://artport.whitney.org/commissions/softwarestructures2016/text.html)
+  * [Sol LeWitt: A Wall Drawing Retrospective](https://www.youtube.com/watch?v=c4cgB4vJ2XY)
+  * Rafaël Rozendaal, [Websites](http://www.newrafael.com/websites/), [selling websites](https://en.wikipedia.org/wiki/Rafa%C3%ABl_Rozendaal#Selling_websites)
+
+* BUY
+  * Same as Week 1
+
+* DO
+  * Create a dynamic p5.js sketch that uses variables and if / else if / else statements. Your sketch must have at least: 
+    * One element that responds to user input (eg. mouse movement).
+    * One element that changes over time, independently of user input.
+    * One element that is different each time the sketch is loaded.  
+
+    You can either create a new sketch or continue developing your portrait from week 1, \*\*\***BUT**\*\*\* if you keep working on your portrait make sure you duplicate the original sketch and work on it in a new file. You can do this easily by:
+    * Opening your portrait and clicking "duplicate" at the top of the p5.js web editor. You should see the filename of your current sketch is now "[original file name] copy", which you can rename.
+    * Copying and pasting the code from your original sketch into a new sketch.
+
+  * [Create a Github Issue](https://help.github.com/articles/creating-an-issue/) in the Issues section of this repository for each question you have about the homework and try to answer other questions posted by your peers. You are also highly encouraged to start a conversation about anything related to the class in the Issues section.
+
+### Your Homework
+* Chino -- [link to sketch](https://i.pinimg.com/736x/b7/8c/1a/b78c1ad70608d2c9ad8b374895b389c3--apple-sketch-drawing-tips.jpg)
+
+
 ## Week 1
 * READ/WATCH
   * Dunne & Raby, ["Design Noir"](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf), Section 01
