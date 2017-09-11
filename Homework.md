@@ -22,7 +22,7 @@
   * [Create a Github Issue](https://help.github.com/articles/creating-an-issue/) in the Issues section of this repository for each question you have about the homework and try to answer other questions posted by your peers. You are also highly encouraged to start a conversation about anything related to the class in the Issues section.
 
 ### Your Homework
-* Chino -- [link to sketch](https://i.pinimg.com/736x/b7/8c/1a/b78c1ad70608d2c9ad8b374895b389c3--apple-sketch-drawing-tips.jpg)
+* Chino -- [link to sketch](https://i.pinimg.com/736x/b7/8c/1a/b78c1ad70608d2c9ad8b374895b389c3--apple-sketch-drawing-tips.jpg), [link to code](http://alpha.editor.p5js.org/chjno/sketches/ByEv9bAtb)
 * Monica -- [Link to sketch](http://alpha.editor.p5js.org/full/SJ8-x7zqW)
 
 
