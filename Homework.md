@@ -24,6 +24,7 @@
 ### Your Homework
 * Chino -- [link to sketch](https://i.pinimg.com/736x/b7/8c/1a/b78c1ad70608d2c9ad8b374895b389c3--apple-sketch-drawing-tips.jpg), [link to code](http://alpha.editor.p5js.org/chjno/sketches/ByEv9bAtb)
 * Monica -- [Link to sketch](http://alpha.editor.p5js.org/full/SJ8-x7zqW)
+* Stephanie -- [link to sketch](https://alpha.editor.p5js.org/full/H1RC-jN9-), [link to code](https://alpha.editor.p5js.org/stephanielha/sketches/H1RC-jN9-)
 
 
 ## Week 1
