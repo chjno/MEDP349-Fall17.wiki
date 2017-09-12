@@ -27,6 +27,7 @@
 * Stephanie -- [link to sketch](https://alpha.editor.p5js.org/full/H1RC-jN9-), [link to code](https://alpha.editor.p5js.org/stephanielha/sketches/H1RC-jN9-)
 * Emily -- [link to sketch](http://alpha.editor.p5js.org/emilyjacob/sketches/SkNdL2SqW)
 * Beatrice -- [link to sketch](https://alpha.editor.p5js.org/full/ry7eF3HqZ), [link to code](https://alpha.editor.p5js.org/bviri/sketches/ry7eF3HqZ)
+* Alex -- [link to sketch](http://alpha.editor.p5js.org/full/H1u452N9Z), [link to code](http://alpha.editor.p5js.org/a.pitre/sketches/H1u452N9Z)
 
 ## Week 1
 * READ/WATCH
