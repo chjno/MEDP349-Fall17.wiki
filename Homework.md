@@ -10,7 +10,7 @@
   * Bring your physical computing supplies to the next class.
 
 ### Your Homework
-* Chino -- [fullscreen](https://i.pinimg.com/736x/b7/8c/1a/b78c1ad70608d2c9ad8b374895b389c3--apple-sketch-drawing-tips.jpg), [code](http://alpha.editor.p5js.org/chjno/sketches/ByEv9bAtb)
+* Chino -- [noise](http://alpha.editor.p5js.org/full/HJ_gwCE5Z) (mapped to mouseY), [code](http://alpha.editor.p5js.org/chjno/sketches/HJ_gwCE5Z)
 
 ## Week 2
 * READ/EXPLORE
