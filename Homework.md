@@ -1,5 +1,17 @@
 # [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines)
 
+## Week 3
+* BUY
+  * Same as Week 1
+
+* DO
+  * Create a sketch that incorporates iteration. Your sketch should utilize what we've learned until now as well as for loops and arrays. Feel free to take inspiration from the artists we looked at in class - Sol LeWitt, Rafaël Rozendaal, Young-Hae Chang Heavy Industries.
+  * Review the material covered in weeks 1-3 and make sure you are comfortable with it. We will have an open book quiz next class. Post any questions to the Issues section of the syllabus.
+  * Bring your physical computing supplies to the next class.
+
+### Your Homework
+* Chino -- [fullscreen](https://i.pinimg.com/736x/b7/8c/1a/b78c1ad70608d2c9ad8b374895b389c3--apple-sketch-drawing-tips.jpg), [code](http://alpha.editor.p5js.org/chjno/sketches/ByEv9bAtb)
+
 ## Week 2
 * READ/EXPLORE
   * Casey Reas, [{Software} Structures](https://whitney.org/Exhibitions/Artport/Commissions/SoftwareStructures), [map](http://artport.whitney.org/commissions/softwarestructures2016/map.html), [text](http://artport.whitney.org/commissions/softwarestructures2016/text.html)
