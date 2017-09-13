@@ -30,6 +30,8 @@
 * Alex -- [link to sketch](http://alpha.editor.p5js.org/full/H1u452N9Z), [link to code](http://alpha.editor.p5js.org/a.pitre/sketches/H1u452N9Z)
 * james -- [link to sketch](https://alpha.editor.p5js.org/full/HkTDEvNtZ), [link to code](https://alpha.editor.p5js.org/jchrzan/sketches/HkTDEvNtZ)
 * Paige -- [link to sketch](http://alpha.editor.p5js.org/full/r1rbtf85b), [link to code](http://alpha.editor.p5js.org/paigem/sketches/r1rbtf85b)
+* Michelle--[link to sketch](http://alpha.editor.p5js.org/full/H1ufk975W), [link to code] 
+ (http://alpha.editor.p5js.org/mhernandez688/sketches/H1ufk975W)
 
 ## Week 1
 * READ/WATCH
