@@ -10,7 +10,7 @@
   * Bring your physical computing supplies to the next class.
 
 ### Your Homework
-* Chino -- [noise](http://alpha.editor.p5js.org/full/HJ_gwCE5Z) - mapped to mouseY, mine doesn't use arrays but yours should :)  
+* Chino -- [noise](http://alpha.editor.p5js.org/full/HJ_gwCE5Z) - mapped to mouseY, mine doesn't use arrays & loops but yours should :)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[code](http://alpha.editor.p5js.org/chjno/sketches/HJ_gwCE5Z)
 
 ## Week 2
