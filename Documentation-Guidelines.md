@@ -6,8 +6,9 @@ Here are some documentation guidelines to keep in mind.
 
 * What is it? What does it do?
   * Include photos, videos, screen captures, etc.. If it's interactive, show the interaction with a video.
-* Include technical diagrams, code snippets, etc.
-* Code should be well-commented.
+* How does it work?
+  * Include your circuit, technical diagrams, code snippets, etc.
+  * Code should be well-commented.
 
 ### Process
 
@@ -17,7 +18,7 @@ Here are some documentation guidelines to keep in mind.
 * Early sketches, prototypes, etc. are great to look back on and provide depth to your project.
 * Show the tools and materials you used.
 * Discuss challenges, design decisions, epiphanies, etc.
-* **[IMPORTANT]** Provide citations when you get ideas, inspiration or technical assistance from elsewhere.
+* **IMPORTANT:** Provide citations when you get ideas, inspiration or technical assistance from elsewhere.
 
 ### Conclusions
 
