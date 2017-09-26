@@ -12,7 +12,7 @@
 ### Your Homework
 * Chino -- [noise](http://alpha.editor.p5js.org/full/HJ_gwCE5Z), [code](http://alpha.editor.p5js.org/chjno/sketches/HJ_gwCE5Z) - mapped to mouseY, mine doesn't use arrays but yours should :)  
 * Alex -- [rug burn](https://alpha.editor.p5js.org/full/rkPxaaT9Z),[code](https://alpha.editor.p5js.org/a.pitre/sketches/rkPxaaT9Z)
-*Michelle--[Oracle Doors](http://alpha.editor.p5js.org/full/H1F-tHxs-),[code](http://alpha.editor.p5js.org/mhernandez688/sketches/H1F-tHxs-)
+* Michelle--[Oracle Doors](http://alpha.editor.p5js.org/full/H1F-tHxs-),[code](http://alpha.editor.p5js.org/mhernandez688/sketches/H1F-tHxs-)
 
 ## Week 2
 * READ/EXPLORE
