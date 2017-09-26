@@ -13,7 +13,7 @@
 * Chino -- [noise](http://alpha.editor.p5js.org/full/HJ_gwCE5Z), [code](http://alpha.editor.p5js.org/chjno/sketches/HJ_gwCE5Z) - mapped to mouseY, mine doesn't use arrays but yours should :)  
 * Alex -- [rug burn](https://alpha.editor.p5js.org/full/rkPxaaT9Z),[code](https://alpha.editor.p5js.org/a.pitre/sketches/rkPxaaT9Z)
 * Michelle--[Oracle Doors](http://alpha.editor.p5js.org/full/H1F-tHxs-),[code](http://alpha.editor.p5js.org/mhernandez688/sketches/H1F-tHxs-)
-
+* Monica -- [Lindo Y Querido](http://alpha.editor.p5js.org/full/Bypbe3rob), [Code](http://alpha.editor.p5js.org/monicaflores10/sketches/Bypbe3rob) 
 ## Week 2
 * READ/EXPLORE
   * Casey Reas, [{Software} Structures](https://whitney.org/Exhibitions/Artport/Commissions/SoftwareStructures), [map](http://artport.whitney.org/commissions/softwarestructures2016/map.html), [text](http://artport.whitney.org/commissions/softwarestructures2016/text.html)
