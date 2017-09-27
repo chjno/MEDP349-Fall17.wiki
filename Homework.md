@@ -17,6 +17,7 @@
 * Stephanie -- [Stand Out](http://alpha.editor.p5js.org/full/r1l6PrujW), [Code](http://alpha.editor.p5js.org/stephanielha/sketches/r1l6PrujW) 
 * Paige -- [week 3 hw](http://alpha.editor.p5js.org/full/BJcarL3q-) / [code](http://alpha.editor.p5js.org/paigem/sketches/BJcarL3q-)
 * Harris -- [Depression](https://alpha.editor.p5js.org/full/rkj-Ds_oZ) / [code](https://alpha.editor.p5js.org/Harris2.0/sketches/rkj-Ds_oZ)
+* James -- [wiggly oscillator](https://alpha.editor.p5js.org/full/ryXfwNOsW),[code](https://alpha.editor.p5js.org/jchrzan/sketches/ryXfwNOsW)
 
 
 ## Week 2
