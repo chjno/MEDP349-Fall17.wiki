@@ -51,6 +51,7 @@
 * Paige -- [link to sketch](http://alpha.editor.p5js.org/full/r1rbtf85b), [link to code](http://alpha.editor.p5js.org/paigem/sketches/r1rbtf85b)
 * Michelle--[link to sketch](http://alpha.editor.p5js.org/full/H1ufk975W), [link to code](http://alpha.editor.p5js.org/mhernandez688/sketches/H1ufk975W)
 * Harris -- [link to sketch](https://alpha.editor.p5js.org/full/r1EpXEI9Z), [link to code](https://alpha.editor.p5js.org/Harris2.0/sketches/r1EpXEI9Z)
+* Raphael -- [link to sketch](https://alpha.editor.p5js.org/full/Bkdmyj6F-), [link to code](https://alpha.editor.p5js.org/RunderscoreKash/sketches/Bkdmyj6F-)
 
 ## Week 1
 * READ/WATCH
