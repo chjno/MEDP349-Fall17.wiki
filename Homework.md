@@ -15,7 +15,7 @@
 * Michelle--[Oracle Doors](http://alpha.editor.p5js.org/full/H1F-tHxs-),[code](http://alpha.editor.p5js.org/mhernandez688/sketches/H1F-tHxs-)
 * Monica -- [Lindo Y Querido](http://alpha.editor.p5js.org/full/Bypbe3rob), [Code](http://alpha.editor.p5js.org/monicaflores10/sketches/Bypbe3rob) 
 * Stephanie -- [Stand Out](http://alpha.editor.p5js.org/full/r1l6PrujW), [Code](http://alpha.editor.p5js.org/stephanielha/sketches/r1l6PrujW) 
-* Paige -- [week 3 hw](http://alpha.editor.p5js.org/full/BJcarL3q-)
+* Paige -- [week 3 hw](http://alpha.editor.p5js.org/full/BJcarL3q-) / [code](http://alpha.editor.p5js.org/paigem/sketches/BJcarL3q-)
 
 
 ## Week 2
