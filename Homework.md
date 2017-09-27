@@ -10,12 +10,12 @@
 * DO
   * [Take home quiz](https://chjno.github.io/MEDP349-Fall17/week4/quiz1.html). Try your best to reproduce each sketch but don't kill yourself over it. If a problem is taking you too long, explain in your own words how you think the code should look. Send your solutions to me in a [gist](https://gist.github.com/) and I'll respond with hints and feedback.
 
-  * Add a new page to this wiki (eg. [Chino] Week 4 Response), write a response that answers the following questions and add a link to your response below.
+  * Add a new page to this wiki (eg. `[Chino] Week 4 Response`) and write a response to the readings that answers the following questions. Add a link to your response below.
     * How would you define physical interaction?
     * What makes for a good physical interaction?
     * Can you think of examples from everyday life of what you consider good or bad physical interactions?
 
-  * Come up with a creative application for switches and LEDs like the ones shown in class. Document your work in a new wiki page (eg. [Chino] My Special Switch) and add a link below. See [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines). I don't expect you to go crazy with documentation for smaller prototypes like this but I want you to get in the habit of documenting your physical work. For this week's assignment, you must at least include images, video and a written summary of your work.
+  * Come up with a creative application for switches and LEDs like the ones shown in class (see [class notes](https://github.com/chjno/MEDP349-Fall17/tree/master/week4)). Document your work in a new wiki page (eg. [Chino] My Special Switch) and add a link below. See [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines). I don't expect you to go crazy with documentation for smaller prototypes like this but I want you to get in the habit of documenting your physical work. For this week's assignment, you must at least include images, video and a written summary of your work.
 
   * Go through the exercises in this [electronics lab](https://itp.nyu.edu/physcomp/labs/labs-electronics/electronics/), which covers multimeters and series vs. parallel circuits. Peter Jackson's office has a few multimeters you can use. Here are a few things to keep in mind:
     * The diagrams use a DC power supply with a 5V voltage regulator, but you can supply power from your Arduino using the 5V and GND pins.
