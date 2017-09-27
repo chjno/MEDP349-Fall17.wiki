@@ -1,4 +1,29 @@
-# [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines)
+<h1 align="center">
+<a href="https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines">*** Documentation Guidelines ***</a>
+</h1>
+
+## Week 4
+* READ
+  * Chris Crawford, [*The Art of Interactive Design*](https://drive.google.com/file/d/0B-qUAD3xSz2-anlBX0dRcFg4alU/view?usp=sharing), Ch. 1
+  * Bret Victor, [*A Brief Rant on the Future of Interaction Design*](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/)
+
+* DO
+  * Add a new page to this wiki (eg. [Chino] Week 4 Response), write a response that answers the following questions and add a link to your response below.
+    * How would you define physical interaction?
+    * What makes for a good physical interaction?
+    * Can you think of examples from everyday life of what you consider good or bad physical interactions?
+
+  * Go through the exercises in this [electronics lab](https://itp.nyu.edu/physcomp/labs/labs-electronics/electronics/), which covers multimeters, and series vs. parallel circuits. Peter Jackson has a few multimeters you can use. You can just read through the lab if you absolutely can't get your hands on a multimeter but I highly recommend getting some hands on time with one because it's an invaluable tool for troubleshooting circuits.
+    * The diagrams use a DC power supply with a 5V voltage regulator, but you can supply power from your Arduino using the 5V and GND pins.
+    * For the last section, the potentiometers in your kit should be breadboard compatible. If not, just read through this part and make sure you understand it.
+    * Be careful when you're on the current setting on the multimeter - if you try to measure voltage while on the current setting, you'll blow the fuse on the multimeter.
+
+  * Come up with a creative application for switches and LEDs like the ones shown in class. Document your work in a new wiki page (eg. [Chino] My Special Switch) and add a link below. See [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines). I don't expect you to go crazy with documentation for smaller prototypes like this but I want you to get in the habit of documenting your physical work. For this week's assignment, you must at least include images, video and a written summary of your work.
+
+  * [Take home quiz](https://chjno.github.io/MEDP349-Fall17/week4/quiz1.html). Try your best to reproduce each sketch but don't kill yourself over it. If a problem is taking you too long, explain in your own words how you think the code should look. Send your solutions to me in a [gist](https://gist.github.com/) and I'll respond with hints and feedback.
+
+### Your Homework
+* Chino -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BChino%5D-Week-1-Response), [My Special Switch]()
 
 ## Week 3
 * BUY
@@ -6,7 +31,9 @@
 
 * DO
   * Create a sketch that incorporates iteration. Your sketch should utilize what we've learned until now as well as for loops and arrays. Feel free to take inspiration from the artists we looked at in class - Sol LeWitt, Rafaël Rozendaal, Young-Hae Chang Heavy Industries.
+
   * Review the material covered in weeks 1-3 and make sure you are comfortable with it. We will have an open book quiz next class. Post any questions to the Issues section of the syllabus.
+
   * Bring your physical computing supplies to the next class.
 
 ### Your Homework
@@ -23,9 +50,9 @@
 
 ## Week 2
 * READ/EXPLORE
-  * Casey Reas, [{Software} Structures](https://whitney.org/Exhibitions/Artport/Commissions/SoftwareStructures), [map](http://artport.whitney.org/commissions/softwarestructures2016/map.html), [text](http://artport.whitney.org/commissions/softwarestructures2016/text.html)
-  * [Sol LeWitt: A Wall Drawing Retrospective](https://www.youtube.com/watch?v=c4cgB4vJ2XY)
-  * Rafaël Rozendaal, [Websites](http://www.newrafael.com/websites/), [selling websites](https://en.wikipedia.org/wiki/Rafa%C3%ABl_Rozendaal#Selling_websites)
+  * Casey Reas, [*{Software} Structures*](https://whitney.org/Exhibitions/Artport/Commissions/SoftwareStructures), [map](http://artport.whitney.org/commissions/softwarestructures2016/map.html), [text](http://artport.whitney.org/commissions/softwarestructures2016/text.html)
+  * [*Sol LeWitt: A Wall Drawing Retrospective*](https://www.youtube.com/watch?v=c4cgB4vJ2XY)
+  * Rafaël Rozendaal, [websites](http://www.newrafael.com/websites/), [on selling websites](https://en.wikipedia.org/wiki/Rafa%C3%ABl_Rozendaal#Selling_websites)
 
 * BUY
   * Same as Week 1
@@ -56,10 +83,8 @@
 * Raphael -- [link to sketch](https://alpha.editor.p5js.org/full/Bkdmyj6F-), [link to code](https://alpha.editor.p5js.org/RunderscoreKash/sketches/Bkdmyj6F-)
 
 ## Week 1
-* READ/WATCH
-  * Dunne & Raby, ["Design Noir"](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf), Section 01
-    * [Add a new page to this wiki](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/), include your name in the title ([example](https://github.com/chjno/medp349-fall17/wiki/%5BChino%5D-Week-1-Response)) and post a response to the reading, about 3-5 paragraphs long. This is not a formal essay so feel free to be creative and address the parts of the reading that speak to you. Add a link to your response below by editing this page.
-  * (**Optional**) Watch [p5.js Tutorials 1.3 and 1.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) or Read [Learning Processing, Ch. 1](http://sites.cofa.unsw.edu.au/~z9270907/processing/documents/Learning%20Processing%20A%20Beginner's%20Guide%20to%20Programming%20lession1.pdf) (keep in mind there may be slight differences between Processing and p5.js if reading the book)
+* READ
+  * Dunne & Raby, [*Design Noir*](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf), Section 01
 
 * BUY
   * We won't need these until week 4 (9/27) but don't leave this to the last minute. If ordering, shipping could take a while.
@@ -68,10 +93,15 @@
     * [Wires with alligator clips](https://www.amazon.com/SE-TL10-10-Piece-Alligator-Clips/dp/B0002KRABU/ref=sr_1_1?ie=UTF8&qid=1503435680&sr=8-1&keywords=alligator+clip+wires)
 
 * DO
+  * [Add a new page to this wiki](https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/), include your name in the title ([example](https://github.com/chjno/medp349-fall17/wiki/%5BChino%5D-Week-1-Response)) and post a response to the reading, about 3-5 paragraphs long. This is not a formal essay so feel free to be creative and address the parts of the reading that speak to you. Add a link to your response below by editing this page.
+
   * Create a [Github Account](https://github.com/). You'll need it to edit this page.
+
   * [Watch this repository](https://help.github.com/articles/watching-repositories/) to make sure you receive notifications for new [Issues](https://help.github.com/articles/about-issues/), which we'll be using as a discussion/help forum. Click the watch button at the top right of this page and select "watching."
 ![watch](https://help.github.com/assets/images/help/repository/repo-actions-watch.png)
+
   * Create a self-portrait in [p5.js](http://alpha.editor.p5js.org/) using [2D primitive shapes](https://p5js.org/reference/#group-Shape) - `point(), line(), ellipse(), arc(), triangle(), rect(), quad()` - and [basic color functions](https://p5js.org/reference/#group-Color) - `background(), fill(), noFill(), stroke(), noStroke(), strokeWeight()`. You are welcome to be loose in your interpretation of "self-portrait." Add a link to your sketch below by editing this page.
+
   * [Create a Github Issue](https://help.github.com/articles/creating-an-issue/) in the Issues section of this repository for each question you have about the homework and try to answer other questions posted by your peers. You are also highly encouraged to start a conversation about anything related to the class in the Issues section.
 
 ### Your Homework
