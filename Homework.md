@@ -22,6 +22,8 @@
     * Ignore anything about soldering. For the last section, the potentiometers in your kit should be breadboard compatible. If not, just read through this part and make sure you understand it.
     * Be careful when you're on the current setting on the multimeter - if you try to measure voltage while on the current setting, you'll blow the fuse on the multimeter.
 
+  * Buy any supplies you're missing.
+
 ### Your Homework
 * Chino -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BChino%5D-Week-1-Response), [My Special Switch]()
 
