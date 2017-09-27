@@ -13,7 +13,7 @@
     * What makes for a good physical interaction?
     * Can you think of examples from everyday life of what you consider good or bad physical interactions?
 
-  * Go through the exercises in this [electronics lab](https://itp.nyu.edu/physcomp/labs/labs-electronics/electronics/), which covers multimeters, and series vs. parallel circuits. Peter Jackson has a few multimeters you can use. You can just read through the lab if you absolutely can't get your hands on a multimeter but I highly recommend getting some hands on time with one because it's an invaluable tool for troubleshooting circuits.
+  * Go through the exercises in this [electronics lab](https://itp.nyu.edu/physcomp/labs/labs-electronics/electronics/), which covers multimeters and series vs. parallel circuits. Peter Jackson has a few multimeters you can use. You can just read through the lab if you absolutely can't get your hands on a multimeter but I highly recommend getting some hands on time with one because it's an invaluable tool for troubleshooting circuits.
     * The diagrams use a DC power supply with a 5V voltage regulator, but you can supply power from your Arduino using the 5V and GND pins.
     * For the last section, the potentiometers in your kit should be breadboard compatible. If not, just read through this part and make sure you understand it.
     * Be careful when you're on the current setting on the multimeter - if you try to measure voltage while on the current setting, you'll blow the fuse on the multimeter.
