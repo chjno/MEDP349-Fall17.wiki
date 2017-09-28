@@ -20,7 +20,7 @@
   * Go through the exercises in this [electronics lab](https://itp.nyu.edu/physcomp/labs/labs-electronics/electronics/), which covers multimeters and series vs. parallel circuits. Peter Jackson's office has a few multimeters you can use. Here are a few things to keep in mind:
     * The diagrams use a DC power supply with a 5V voltage regulator, but you can supply power from your Arduino using the 5V and GND pins.
     * Ignore anything about soldering. For the last section, the potentiometers in your kit should be breadboard compatible. If not, just read through this part and make sure you understand it.
-    * Be careful when you're on the current setting on the multimeter - if you try to measure voltage while on the current setting, you'll blow the fuse on the multimeter.
+    * Be careful when your multimeter is set to measure current - if you try to measure voltage while on the current setting, you'll blow the fuse on your multimeter.
 
   * Buy any supplies you're missing.
 
