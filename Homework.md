@@ -30,6 +30,7 @@
 * Stephanie -- [Reading Reponse](https://github.com/chjno/MEDP349-Fall17/wiki/%5BStephanie%5D-Week-2-Response), [Snappy Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Snappy-Switch)
 * James -- [switchhhh](https://github.com/chjno/MEDP349-Fall17/wiki/James'-Switch)
 * Beatrice -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BBeatrice%5D-Week-2-Response), [Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Heart-Switch)
+* Alex -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/Alex-Pitre-Week-4-Response),
 
 
 ## Week 3
