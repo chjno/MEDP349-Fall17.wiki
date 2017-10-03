@@ -28,6 +28,7 @@
 * Chino -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BChino%5D-Week-1-Response), [My Special Switch]()
 * Paige -- [Reading Reponse](https://github.com/chjno/MEDP349-Fall17/wiki/Week-4-Reading-Response), [My Ball Switch](https://github.com/chjno/MEDP349-Fall17/wiki/My-Light-Up-Ball-Switch)
 * Stephanie -- [Reading Reponse](https://github.com/chjno/MEDP349-Fall17/wiki/%5BStephanie%5D-Week-2-Response), [Snappy Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Snappy-Switch)
+* James -- [switchhhh](https://github.com/chjno/MEDP349-Fall17/wiki/James'-Switch)
 
 
 ## Week 3
