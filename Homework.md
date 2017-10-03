@@ -26,6 +26,7 @@
 
 ### Your Homework
 * Chino -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BChino%5D-Week-1-Response), [My Special Switch]()
+* Paige -- [Reading Reponse](https://github.com/chjno/MEDP349-Fall17/wiki/Week-4-Reading-Response), [My Ball Switch](https://github.com/chjno/MEDP349-Fall17/wiki/My-Light-Up-Ball-Switch)
 
 ## Week 3
 * BUY
