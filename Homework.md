@@ -15,6 +15,9 @@
     * Document your work in a new wiki page and add a link below. Your documentation must include images, video, text and code - I've updated the [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines) page with instructions on uploading and sharing code.
     * Here's a guide for [getting Started with Arduino](https://www.arduino.cc/en/Guide/HomePage) if you're using your own computer.
 
+### Your Homework
+* Chino -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BChino%5D-Week-1-Response), [The Thing I Made This Week with Arduino]()
+
 ## Week 4
 * READ
   * Chris Crawford, [*The Art of Interactive Design*](https://drive.google.com/file/d/0B-qUAD3xSz2-anlBX0dRcFg4alU/view?usp=sharing), Ch. 1
