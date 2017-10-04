@@ -8,13 +8,12 @@
   * Tom Igoe, [*Physical Computing’s Greatest Hits (and misses)*](http://www.tigoe.net/blog/category/physicalcomputing/176/)
 
 * DO
-  * [Install Arduino](https://www.arduino.cc/en/Guide/HomePage) if you'll be using your own computer.
-
   * Familiarize yourself with the parts in your Arduino kit.
   * Watch Jeff Feddersen's sensor survey videos: [Sensors - Survey 1](https://vimeo.com/album/2801639/video/102042976), [Sensors - Survey 2](https://vimeo.com/102044250)
 
   * Come up with a creative application for digital input and digital output using your Arduino. We've only covered buttons and LEDs in class but you are encouraged to experiment with other components we haven't covered. You are also encouraged to continue in the spirit of last week's switch assignment and come up with your own digital switch.
     * Document your work in a new wiki page and add a link below. Your documentation must include images, video, text and code - I've updated the [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines) page with instructions on uploading and sharing code.
+    * Here's a guide for [getting Started with Arduino](https://www.arduino.cc/en/Guide/HomePage) if you're using your own computer.
 
 ## Week 4
 * READ
