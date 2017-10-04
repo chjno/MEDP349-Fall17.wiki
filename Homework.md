@@ -31,7 +31,7 @@
 * James -- [switchhhh](https://github.com/chjno/MEDP349-Fall17/wiki/James'-Switch)
 * Beatrice -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BBeatrice%5D-Week-2-Response), [Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Heart-Switch)
 * Alex -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/Alex-Pitre-Week-4-Response),
-* Michelle-- [Switches](vimeo.com/236686212), (vimeo.com/236686318)
+* Michelle-- 
 
 
 ## Week 3
