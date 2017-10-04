@@ -26,9 +26,19 @@ Here are some documentation guidelines to keep in mind.
 * What you would do differently?
 * Future directions
 
-# Adding Your Images to a Github Wiki post
-1. If you haven't already, [create a Github repository](https://help.github.com/articles/create-a-repo/) for your coursework.
+# Embedding Images in a Github Wiki post
+If you know how to upload your images to an online host, you can just follow step 3 to embed them in your post. Otherwise you can follow these steps to upload your images to a Github repository.
+
+1. [Create a Github repository](https://help.github.com/articles/create-a-repo/) for your coursework if you haven't already done so.
 2. [Upload your images to your Github repository](https://help.github.com/articles/adding-a-file-to-a-repository/).
 3. [Embed your image in your post](https://help.github.com/articles/adding-images-to-wikis/).
 
-*Videos cannot be embedded in the Github wiki so upload your video to a site like Vimeo or YouTube and include a link to your video in your post.
+# Sharing Video
+Videos cannot be embedded in the Github wiki so upload your video to a site like Vimeo or YouTube and include a link to your video in your post.
+
+# Sharing Code
+You have three options when it comes to uploading and sharing your code. I would highly recommend storing all of your code in a Github Repository (option 1), but any of these three options is acceptable. Just make sure you provide a link to it in your documentation.
+
+1. [Managing Files in a Github Repository](https://help.github.com/categories/managing-files-in-a-repository/)
+2. [Github Gists](https://gist.github.com/)
+3. [Arduino Web Editor](https://create.arduino.cc/editor)
