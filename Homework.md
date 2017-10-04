@@ -34,6 +34,7 @@
 * Michelle-- [Switches](https://github.com/chjno/MEDP349-Fall17/wiki/Michelle-Switches)
 * Emily -- [Switches](https://github.com/chjno/MEDP349-Fall17/wiki/Week-4-LED-lit)
 * Monica -- [Staple Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Staple-Switch), [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BEmily%5D-Week-4-Reading-Response)
+* Raphael -- [Wet Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Wet-Switch)
 
 ## Week 3
 * BUY
