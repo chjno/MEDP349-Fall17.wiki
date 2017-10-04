@@ -11,13 +11,13 @@ two leads with alligator clips
 9V battery
 green LED
 
-![Diagram](https://photos.app.goo.gl/HY7xOSzeIaEszDzE3)
+[Diagram](https://photos.app.goo.gl/HY7xOSzeIaEszDzE3)
 
-![Recreated what we did in class](https://photos.app.goo.gl/NZjQwXrugH9ifC172)
+[Recreated what we did in class](https://photos.app.goo.gl/NZjQwXrugH9ifC172)
 
-![Put it in the "basket"](https://photos.app.goo.gl/TBUBwU2HmqZ1VkJc2)
+[Put it in the "basket"](https://photos.app.goo.gl/TBUBwU2HmqZ1VkJc2)
 
-![Sat on the snakes head](https://photos.app.goo.gl/hNwslp44XvefVerE3)
+[Sat on the snake's head](https://photos.app.goo.gl/hNwslp44XvefVerE3)
 
 
 
