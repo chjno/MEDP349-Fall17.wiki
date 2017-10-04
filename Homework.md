@@ -33,6 +33,7 @@
 * Alex -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/Alex-Pitre-Week-4-Response),
 * Michelle-- [Switches](https://github.com/chjno/MEDP349-Fall17/wiki/Michelle-Switches)
 * Emily -- [Switches](https://github.com/chjno/MEDP349-Fall17/wiki/Week-4-LED-lit)
+* Monica -- [Staple Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Staple-Switch)
 
 ## Week 3
 * BUY
