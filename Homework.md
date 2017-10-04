@@ -55,6 +55,7 @@
 * Harris -- [Depression](https://alpha.editor.p5js.org/full/rkj-Ds_oZ) / [code](https://alpha.editor.p5js.org/Harris2.0/sketches/rkj-Ds_oZ)
 * James -- [wiggly oscillator](https://alpha.editor.p5js.org/full/ryXfwNOsW),[code](https://alpha.editor.p5js.org/jchrzan/sketches/ryXfwNOsW)
 * Beatrice -- [assignment 3](http://alpha.editor.p5js.org/full/Bk-M8p_i-), [code](http://alpha.editor.p5js.org/bviri/sketches/Bk-M8p_i-)
+* Emily -- [assignment 3](http://alpha.editor.p5js.org/full/rkb7RDdob), [code](http://alpha.editor.p5js.org/emilyjacob/sketches/rkb7RDdob)
 
 
 ## Week 2
