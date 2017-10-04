@@ -32,8 +32,8 @@
 * Beatrice -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BBeatrice%5D-Week-2-Response), [Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Heart-Switch)
 * Alex -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/Alex-Pitre-Week-4-Response),
 * Michelle-- [Switches](https://github.com/chjno/MEDP349-Fall17/wiki/Michelle-Switches)
-* Emily -- [Switches](https://github.com/chjno/MEDP349-Fall17/wiki/Week-4-LED-lit)
-* Monica -- [Staple Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Staple-Switch), [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BEmily%5D-Week-4-Reading-Response)
+* Emily -- [Switches](https://github.com/chjno/MEDP349-Fall17/wiki/Week-4-LED-lit), [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BEmily%5D-Week-4-Reading-Response)
+* Monica -- [Staple Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Staple-Switch)
 * Raphael -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/[Raphael]-Week-4-Response), [Wet Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Wet-Switch) 
 
 ## Week 3
