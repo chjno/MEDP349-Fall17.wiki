@@ -32,7 +32,7 @@
 * Beatrice -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/%5BBeatrice%5D-Week-2-Response), [Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Heart-Switch)
 * Alex -- [Reading Response](https://github.com/chjno/MEDP349-Fall17/wiki/Alex-Pitre-Week-4-Response),
 * Michelle-- [Switches](https://github.com/chjno/MEDP349-Fall17/wiki/Michelle-Switches)
-
+* Emily -- [Switches] (https://github.com/chjno/MEDP349-Fall17/wiki/Week-4-LED-lit), 
 
 ## Week 3
 * BUY
