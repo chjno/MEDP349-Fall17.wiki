@@ -2,6 +2,6 @@ My switch stops two LEDs from blinking when you press the button. I wanted the b
 
 [My Simple Switch](https://youtu.be/evax1quBMgA)
 
-![](https://imgur.com/7wLKnbV) 
+![](https://i.imgur.com/7wLKnbV.jpg)
 
-![](https://imgur.com/rNPsIii)
+![](https://i.imgur.com/rNPsIii.jpg)
