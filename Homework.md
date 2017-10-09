@@ -17,7 +17,7 @@
 
 ### Your Homework
 * Chino -- [The Thing I Made This Week with My Arduino]()
-* Raphael -- [Simple Switch](https://github.com/chjno/MEDP349-Fall17/wiki/My-Simple-Switch), [Code](https://github.com/stephanielha/homework/blob/master/switch) 
+* Stephanie -- [Simple Switch](https://github.com/chjno/MEDP349-Fall17/wiki/My-Simple-Switch), [Code](https://github.com/stephanielha/homework/blob/master/switch) 
 
 ## Week 4
 * READ
