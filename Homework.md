@@ -18,6 +18,7 @@
 ### Your Homework
 * Chino -- [The Thing I Made This Week with My Arduino]()
 * Stephanie -- [Simple Switch](https://github.com/chjno/MEDP349-Fall17/wiki/My-Simple-Switch), [Code](https://github.com/stephanielha/homework/blob/master/switch) 
+* Alex -- [Christmas in October](https://github.com/chjno/MEDP349-Fall17/wiki/Christmas-in-October)
 
 ## Week 4
 * READ
