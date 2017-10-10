@@ -1,18 +1,15 @@
-/*
 
-*/
+    int switchState = 0;
 
-int switchState = 0;
+    void setup() {
+       pinMode(3, OUTPUT);
+        pinMode(4, OUTPUT);
+        pinMode(5, OUTPUT);
+       pinMode(2, OUTPUT);
+    }
 
-void setup() {
-    pinMode(3, OUTPUT);
-    pinMode(4, OUTPUT);
-    pinMode(5, OUTPUT);
-    pinMode(2, OUTPUT);
-}
-
-void loop() {
-    switchState = digitalRead(2);
+    void loop() {
+        switchState = digitalRead(2);
     
     if (switchState == LOW) {
       digitalWrite(3, HIGH);
