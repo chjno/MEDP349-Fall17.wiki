@@ -2,5 +2,5 @@ For my switch, if you press the button, one LED light will turn on and the other
 
 [https://youtu.be/rOZ9rTSZwzI](video)
 
-![](https://lh3.google.com/u/0/d/0Bwiz7FUw7Wb4dXpTNEpOMVRaZXc=w1270-h560-iv1)
+![](https://i.imgur.com/XhaTlnx.jpg)
 
