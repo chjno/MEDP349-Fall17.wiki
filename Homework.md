@@ -2,6 +2,22 @@
 <a href="https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines">*** Documentation Guidelines ***</a>
 </h1>
 
+## Week 6
+* READ
+  * Alexis Lloyd, [*If This Toaster Could Talk: Narratives in the age of the smart object*](https://www.theatlantic.com/technology/archive/2013/09/if-this-toaster-could-talk/279276/)
+    * Make sure you look at all the projects/references the article links to.
+
+* DO
+  * Find three physical computing projects that you like and add links to them below. Here are a few places you can look - [Arduino Project Hub](https://create.arduino.cc/projecthub), [Hackster](https://www.hackster.io/arduino/projects), [Hackaday](https://hackaday.io/projects), [Instructables](http://www.instructables.com/), [All About Circuits](https://www.allaboutcircuits.com/), etc.
+    * Start thinking about what you might do for your "midterm" project using Arduino and p5.js and come to class prepared to talk about your ideas.
+
+  * Come up with a creative application for digital and/or analog input/output using your Arduino.
+    * **Note:** Think more along the lines of [*knife-wielding tentacle*](https://www.youtube.com/watch?v=pQ2dI_B_Ycg) and less [*sensor makes servo move*](https://www.arduino.cc/en/Tutorial/Knob). If you need inspiration, look at what other people have made using the same components. Try to apply what we're learning in a way that interests you, whether that be artistic, humorous, practical, etc.
+    * Document your work in a new wiki page and add a link below. Link to your code in your post, not here.
+
+### Your Homework
+* Chino -- [The Thing I Made This Week with My Arduino]()
+
 ## Week 5
 * READ
   * Donald Norman, [*The Design of Everyday Things*](https://drive.google.com/open?id=0B-qUAD3xSz2-QW1KdTRRMU9XSk0), Ch. 1
@@ -22,7 +38,7 @@
 * Beatrice -- [Simple Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Simple-Switch), [Code](https://github.com/bviri/homework/blob/master/simpleSwitch.ino)
 * Paige -- [Light Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Blinking-Light-Switch) / [code](https://github.com/chjno/MEDP349-Fall17/wiki/code)
 * Emily -- [Button Switch](https://github.com/chjno/MEDP349-Fall17/issues/8) / [code](https://github.com/emilyjacob96/MEDP349-Fall17/blob/f4e1b6e1b403838f911b13fe3837f178540593a1/Button%20LED)
-* Harris --[Alternating Lights](https://github.com/chjno/MEDP349-Fall17/wiki/Alternating-Lights) / [code] (https://github.com/ThatGuyHarris2/stuff/blob/master/week5)
+* Harris --[Alternating Lights](https://github.com/chjno/MEDP349-Fall17/wiki/Alternating-Lights) / [code](https://github.com/ThatGuyHarris2/stuff/blob/master/week5)
 
 ## Week 4
 * READ
