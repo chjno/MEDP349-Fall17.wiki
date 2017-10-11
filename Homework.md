@@ -21,7 +21,7 @@
 * Alex -- [Christmas in October](https://github.com/chjno/MEDP349-Fall17/wiki/Christmas-in-October)
 * Beatrice -- [Simple Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Simple-Switch), [Code](https://github.com/bviri/homework/blob/master/simpleSwitch.ino)
 * Paige -- [Light Switch](https://github.com/chjno/MEDP349-Fall17/wiki/Blinking-Light-Switch) / [code](https://github.com/chjno/MEDP349-Fall17/wiki/code)
-* Emily -- [Button Switch](https://github.com/chjno/MEDP349-Fall17/wiki/) / [code](https://github.com/emilyjacob96/MEDP349-Fall17/blob/f4e1b6e1b403838f911b13fe3837f178540593a1/Button%20LED)
+* Emily -- [Button Switch](https://github.com/chjno/MEDP349-Fall17/issues/8) / [code](https://github.com/emilyjacob96/MEDP349-Fall17/blob/f4e1b6e1b403838f911b13fe3837f178540593a1/Button%20LED)
 
 ## Week 4
 * READ
