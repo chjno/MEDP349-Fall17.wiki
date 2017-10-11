@@ -1,0 +1,2 @@
+Using the exapmle of the space ship interface from the arduino kit book, i built a circuit that would turn on one red LED, and when a switch is pressed, the other two green LEDs would start flashing. Unfortunately, while my circuit seems to be properly hooked up, the compiler isn't working properly at home for me and i wasn't able to get it started up.
+![](https://github.com/ThatGuyHarris2/stuff/blob/master/20171011_014146.jpg?raw=true)
