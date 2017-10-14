@@ -17,6 +17,7 @@
 
 ### Your Homework
 * Chino -- [The Thing I Made This Week with My Arduino]()
+* Alex -- [1](https://hackaday.io/project/13466-raspberry-pi-smart-mirror),[2](https://create.arduino.cc/projecthub/Rick_Findus/arduino-sunflower-c4fd84?ref=platform&ref_id=424_trending___&offset=4),[3](https://create.arduino.cc/projecthub/G4lile0/3d-printed-lunar-phase-clock-e917be?ref=platform&ref_id=424_trending___&offset=2503),[homework]()
 
 ## Week 5
 * READ
