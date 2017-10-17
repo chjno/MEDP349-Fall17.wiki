@@ -5,5 +5,9 @@ I have a green, blue and red LED and they are worked and timed differently. When
 [video](https://vimeo.com/238518069)
 
 
-![](file:///Users/emilyjacob/Desktop/fs_1.JPG)
+![fs_1](https://user-images.githubusercontent.com/31677718/31646270-e320f4ce-b2ce-11e7-8c8f-c3b7dec16a11.JPG)
+
+![fs_2](https://user-images.githubusercontent.com/31677718/31646293-1813a5d2-b2cf-11e7-8e52-5c3f10852993.JPG)
+
+![fs_3](https://user-images.githubusercontent.com/31677718/31646309-3378ec6a-b2cf-11e7-850d-3b00bfa33dbb.JPG)
 
