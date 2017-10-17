@@ -20,6 +20,9 @@
 [Future Textile Library](https://www.wearablemedia.studio/future-textile-library)  
 10/21 - 12/22
 
+[Hunter Career/Internship Fair](https://hunter-cuny-csm.symplicity.com/events/fda92a425e5c78447249c04889b3a21b/overview)  
+10/25
+
 # Ongoing
 
 [Sonic Arcade: Shaping Space with Sound @ Museum of Arts and Design](http://madmuseum.org/sonic-arcade-shaping-space-with-sound)  
