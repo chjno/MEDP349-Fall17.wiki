@@ -20,6 +20,7 @@
 * Alex -- [1](https://hackaday.io/project/13466-raspberry-pi-smart-mirror),[2](https://create.arduino.cc/projecthub/Rick_Findus/arduino-sunflower-c4fd84?ref=platform&ref_id=424_trending___&offset=4),[3](https://create.arduino.cc/projecthub/G4lile0/3d-printed-lunar-phase-clock-e917be?ref=platform&ref_id=424_trending___&offset=2503),[Breathe Out](https://github.com/chjno/MEDP349-Fall17/wiki/Breathe-Out)
 * Monica -- [One](https://create.arduino.cc/projecthub/andriy-baranov/fidget-spinner-rpm-counter-253ac0?ref=platform&ref_id=424_trending___&offset=49), [Two](https://www.hackster.io/Rick_Findus/arduino-sunflower-c4fd84), [Three](https://www.hackster.io/Noshirt/arduino-keyboard-faea5d)
 * Stephanie -- [1](https://create.arduino.cc/projecthub/kimbab-studio/cubik-lamp-c18d0e?ref=platform&ref_id=424_trending___&offset=3), [2](https://create.arduino.cc/projecthub/Lucas_Ainsworth/wizard-s-walking-staff-ed7e08?ref=platform&ref_id=424_trending___&offset=67), [3](https://create.arduino.cc/projecthub/circuito-io-team/robotic-arm-from-recycled-materials-7e318a?ref=platform&ref_id=424_trending___&offset=425)
+* Michelle-- [1](https://hackaday.io/project/9103-speech-recognition-and-synthesis-with-arduino), [2](http://www.instructables.com/id/How-to-build-an-Arduino-synth/), [3](http://www.instructables.com/id/Arduino-Lie-Detector/)
 ## Week 5
 * READ
   * Donald Norman, [*The Design of Everyday Things*](https://drive.google.com/open?id=0B-qUAD3xSz2-QW1KdTRRMU9XSk0), Ch. 1
