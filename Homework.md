@@ -27,6 +27,8 @@
 
 * Beatrice - [1](https://www.hackster.io/Rick_Findus/arduino-sunflower-c4fd84), [2](https://create.arduino.cc/projecthub/Homer/arduino-web-based-car-race-brick-game-cb1b30?ref=platform&ref_id=424_trending___&offset=21), [3](https://create.arduino.cc/projecthub/kimbab-studio/cubik-lamp-c18d0e?ref=platform&ref_id=424_trending___&offset=3), [homework](https://github.com/chjno/MEDP349-Fall17/wiki/%22Baking%22-Tool)
 
+* Harris - [Pain-o-Meter](https://github.com/chjno/MEDP349-Fall17/wiki/Pain-O-Meter)
+
 ## Week 5
 * READ
   * Donald Norman, [*The Design of Everyday Things*](https://drive.google.com/open?id=0B-qUAD3xSz2-QW1KdTRRMU9XSk0), Ch. 1
