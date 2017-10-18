@@ -2,6 +2,21 @@
 <a href="https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines">*** Documentation Guidelines ***</a>
 </h1>
 
+## Week 7
+* DO
+  * Start working on your serial project and come to class with a prototype that you can test on your classmates. This can be a p5 sketch, a physical interface, or both. We will spend part of next class discussing your ideas, user testing and providing feedback.
+    * Document your work in progress in a new wiki page and post a link below. 
+
+  * Find three digital interactive projects/artworks/products/etc. that you like and add links to them below.
+
+  * Pick an Arduino tutorial or three that seem interesting and do them. Here are a few places you can look, but don't feel limited to these options: [Arduino Project Hub](https://create.arduino.cc/projecthub), [Arduino Built In Examples](https://www.arduino.cc/en/Tutorial/BuiltInExamples), [Adafruit Learn Arduino](https://learn.adafruit.com/series/learn-arduino), etc.
+
+### Your Homework
+* Chino -- [work in progress]()  
+  1. Renata Gaui, [Hysterical Wearable](https://renatagaui.com/hysterical-wearable.html)
+  2. Zoe Bachman, DIY/GYN - [link 1](https://vimeo.com/217268114), [link 2](https://diy-gyn.net/)
+  3. Melanie Hoff & Dhruv Mehrotra, [Doppelcam](https://melanie-hoff.com/DOPPELCAM/)
+
 ## Week 6
 * READ
   * Alexis Lloyd, [*If This Toaster Could Talk: Narratives in the age of the smart object*](https://www.theatlantic.com/technology/archive/2013/09/if-this-toaster-could-talk/279276/)
@@ -20,13 +35,10 @@
 * Alex -- [1](https://hackaday.io/project/13466-raspberry-pi-smart-mirror),[2](https://create.arduino.cc/projecthub/Rick_Findus/arduino-sunflower-c4fd84?ref=platform&ref_id=424_trending___&offset=4),[3](https://create.arduino.cc/projecthub/G4lile0/3d-printed-lunar-phase-clock-e917be?ref=platform&ref_id=424_trending___&offset=2503),[Breathe Out](https://github.com/chjno/MEDP349-Fall17/wiki/Breathe-Out)
 * Monica -- [One](https://create.arduino.cc/projecthub/andriy-baranov/fidget-spinner-rpm-counter-253ac0?ref=platform&ref_id=424_trending___&offset=49), [Two](https://www.hackster.io/Rick_Findus/arduino-sunflower-c4fd84), [Three](https://www.hackster.io/Noshirt/arduino-keyboard-faea5d)
 * Stephanie -- [1](https://create.arduino.cc/projecthub/kimbab-studio/cubik-lamp-c18d0e?ref=platform&ref_id=424_trending___&offset=3), [2](https://create.arduino.cc/projecthub/Lucas_Ainsworth/wizard-s-walking-staff-ed7e08?ref=platform&ref_id=424_trending___&offset=67), [3](https://create.arduino.cc/projecthub/circuito-io-team/robotic-arm-from-recycled-materials-7e318a?ref=platform&ref_id=424_trending___&offset=425), [Yes Maybe No](https://github.com/chjno/MEDP349-Fall17/wiki/Yes-Maybe-No)
-
 * Michelle-- [1](https://hackaday.io/project/9103-speech-recognition-and-synthesis-with-arduino), [2](http://www.instructables.com/id/How-to-build-an-Arduino-synth/), [3](http://www.instructables.com/id/Arduino-Lie-Detector/)
 * Emily-- [1](https://create.arduino.cc/projecthub/Noshirt/arduino-keyboard-faea5d?ref=similar&ref_id=49682&offset=2), [2](https://create.arduino.cc/projecthub/adaline/lie-detector-0c5e6d?ref=similar&ref_id=56896&offset=4), [3](https://www.allaboutcircuits.com/news/role-aquatic-imaging-robotics-ocean-conservation/), [SenseLED](https://github.com/chjno/MEDP349-Fall17/wiki/Sense-the-LED)
 * Paige - [Blinking Lights](https://github.com/chjno/MEDP349-Fall17/wiki/Blinking-Lights)
-
 * Beatrice - [1](https://www.hackster.io/Rick_Findus/arduino-sunflower-c4fd84), [2](https://create.arduino.cc/projecthub/Homer/arduino-web-based-car-race-brick-game-cb1b30?ref=platform&ref_id=424_trending___&offset=21), [3](https://create.arduino.cc/projecthub/kimbab-studio/cubik-lamp-c18d0e?ref=platform&ref_id=424_trending___&offset=3), [homework](https://github.com/chjno/MEDP349-Fall17/wiki/%22Baking%22-Tool)
-
 * Harris - [Pain-o-Meter](https://github.com/chjno/MEDP349-Fall17/wiki/Pain-O-Meter), [1](https://www.hackster.io/ThothLoki/portable-arduino-temp-humidity-sensor-with-lcd-a750f4), [2](https://hackaday.io/project/27155-magic-frame-everything-is-a-touch-area), [3](https://create.arduino.cc/projecthub/AdiK/pen-stand-gaming-enabled-c6fb49?ref=platform&ref_id=424_trending__intermediate_&offset=7)
 
 ## Week 5
