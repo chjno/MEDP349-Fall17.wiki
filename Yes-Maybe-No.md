@@ -3,6 +3,6 @@ I've been having a hard time making small decisions lately. The stress of school
 [Code](https://github.com/stephanielha/homework/blob/master/YesMaybeNo.ino)
 [Video](https://youtu.be/89MAn2OLgVg)
 
-![1](https://imgur.com/cE6IrAG)
-![2](https://imgur.com/H8FHsWY)
-![3](https://imgur.com/venfHfd)
+![](https://imgur.com/cE6IrAG)
+![](https://imgur.com/H8FHsWY)
+![](https://imgur.com/venfHfd)
