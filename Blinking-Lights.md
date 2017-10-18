@@ -5,3 +5,8 @@ Here is a [video](https://vimeo.com/238687747)
 
 ![](https://i.imgur.com/AwlBmDm.jpg)
 
+The projects I like are:
+
+https://create.arduino.cc/projecthub/kimbab-studio/cubik-lamp-c18d0e?ref=platform&ref_id=424_trending___&offset=3
+https://hackaday.io/project/13210-the-fsociety-keyboard
+https://create.arduino.cc/projecthub/Rick_Findus/arduino-sunflower-c4fd84?ref=platform&ref_id=424_trending___&offset=5
