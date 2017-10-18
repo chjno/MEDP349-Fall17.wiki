@@ -27,7 +27,7 @@
 
 * Beatrice - [1](https://www.hackster.io/Rick_Findus/arduino-sunflower-c4fd84), [2](https://create.arduino.cc/projecthub/Homer/arduino-web-based-car-race-brick-game-cb1b30?ref=platform&ref_id=424_trending___&offset=21), [3](https://create.arduino.cc/projecthub/kimbab-studio/cubik-lamp-c18d0e?ref=platform&ref_id=424_trending___&offset=3), [homework](https://github.com/chjno/MEDP349-Fall17/wiki/%22Baking%22-Tool)
 
-* Harris - [Pain-o-Meter](https://github.com/chjno/MEDP349-Fall17/wiki/Pain-O-Meter)
+* Harris - [Pain-o-Meter](https://github.com/chjno/MEDP349-Fall17/wiki/Pain-O-Meter), [1](https://www.hackster.io/ThothLoki/portable-arduino-temp-humidity-sensor-with-lcd-a750f4), [2](https://hackaday.io/project/27155-magic-frame-everything-is-a-touch-area)[3](https://create.arduino.cc/projecthub/AdiK/pen-stand-gaming-enabled-c6fb49?ref=platform&ref_id=424_trending__intermediate_&offset=7)
 
 ## Week 5
 * READ
