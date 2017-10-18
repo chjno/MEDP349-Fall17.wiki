@@ -24,7 +24,8 @@
 * Michelle-- [1](https://hackaday.io/project/9103-speech-recognition-and-synthesis-with-arduino), [2](http://www.instructables.com/id/How-to-build-an-Arduino-synth/), [3](http://www.instructables.com/id/Arduino-Lie-Detector/)
 * Emily-- [1](https://create.arduino.cc/projecthub/Noshirt/arduino-keyboard-faea5d?ref=similar&ref_id=49682&offset=2), [2](https://create.arduino.cc/projecthub/adaline/lie-detector-0c5e6d?ref=similar&ref_id=56896&offset=4), [3](https://www.allaboutcircuits.com/news/role-aquatic-imaging-robotics-ocean-conservation/), [SenseLED](https://github.com/chjno/MEDP349-Fall17/wiki/Sense-the-LED)
 * Paige - [Blinking Lights](https://github.com/chjno/MEDP349-Fall17/wiki/Blinking-Lights)
-*Beatrice - [1](https://www.hackster.io/Rick_Findus/arduino-sunflower-c4fd84), [2](https://create.arduino.cc/projecthub/Homer/arduino-web-based-car-race-brick-game-cb1b30?ref=platform&ref_id=424_trending___&offset=21), [3](https://create.arduino.cc/projecthub/kimbab-studio/cubik-lamp-c18d0e?ref=platform&ref_id=424_trending___&offset=3), [homework](https://github.com/chjno/MEDP349-Fall17/wiki/%22Baking%22-Tool)
+
+* Beatrice - [1](https://www.hackster.io/Rick_Findus/arduino-sunflower-c4fd84), [2](https://create.arduino.cc/projecthub/Homer/arduino-web-based-car-race-brick-game-cb1b30?ref=platform&ref_id=424_trending___&offset=21), [3](https://create.arduino.cc/projecthub/kimbab-studio/cubik-lamp-c18d0e?ref=platform&ref_id=424_trending___&offset=3), [homework](https://github.com/chjno/MEDP349-Fall17/wiki/%22Baking%22-Tool)
 
 ## Week 5
 * READ
