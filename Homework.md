@@ -16,7 +16,8 @@
   1. Renata Gaui, [Hysterical Wearable](https://renatagaui.com/hysterical-wearable.html)
   2. Zoe Bachman, DIY/GYN - [link 1](https://vimeo.com/217268114), [link 2](https://diy-gyn.net/)
   3. Melanie Hoff & Dhruv Mehrotra, [Doppelcam](https://melanie-hoff.com/DOPPELCAM/)
-*Alex -- 
+
+* Alex -- 
   1. [Solar Mirror Array](https://hackaday.io/project/27373-solar-mirror-array)
   2. [Radiation Detector](https://hackaday.io/project/27508-open-radiation-detector)
   3. [Car Anti-sleeping Cat Lounge Device](http://www.instructables.com/id/Car-Anti-sleeping-Cat-Lounge-Device-Arduino-Projec/)
