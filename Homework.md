@@ -6,6 +6,10 @@
 * DO
   * Start working on your serial project and come to class with a prototype that you can test on your classmates. This can be a p5 sketch, a physical interface, or both. We will spend part of next class discussing your ideas, user testing and providing feedback.
     * Document your work in progress in a new wiki page and post a link below. 
+    * **Serial Project:** Make an interactive project that takes at least one input from the Arduino and produces some sort of output in p5.js using the Arduino's sensor data. This will be due 11/1. Some examples include:
+      * Game + physical controller
+      * Musical instrument
+      * Visual art piece that reacts to the viewer
 
   * Find three digital interactive projects/artworks/products/etc. that you like and add links to them below.
 
