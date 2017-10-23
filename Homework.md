@@ -26,8 +26,7 @@
   2. [Radiation Detector](https://hackaday.io/project/27508-open-radiation-detector)
   3. [Car Anti-sleeping Cat Lounge Device](http://www.instructables.com/id/Car-Anti-sleeping-Cat-Lounge-Device-Arduino-Projec/)
 
-* Stephanie -- 
-
+* Stephanie -- [DJ Ardu-Ino WIP](https://github.com/chjno/MEDP349-Fall17/wiki/DJ-Ardu-Ino-WIP)
 [Arduino Tutorial](https://github.com/chjno/MEDP349-Fall17/wiki/FSR-Tutorial)
 
   1. [WW2 Tank Laser Tag Game](https://hackaday.io/project/27795-ww2-tank-laser-tag-game)
