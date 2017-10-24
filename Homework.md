@@ -16,7 +16,7 @@
   * Pick an Arduino tutorial or three that seem interesting and do them. Here are a few places you can look, but don't feel limited to these options: [Arduino Project Hub](https://create.arduino.cc/projecthub), [Arduino Built In Examples](https://www.arduino.cc/en/Tutorial/BuiltInExamples), [Adafruit Learn Arduino](https://learn.adafruit.com/series/learn-arduino), etc.
 
 ### Your Homework
-* Chino -- [work in progress]()  
+* Chino -- [work in progress]()
   1. Renata Gaui, [Hysterical Wearable](https://renatagaui.com/hysterical-wearable.html)
   2. Zoe Bachman, DIY/GYN - [link 1](https://vimeo.com/217268114), [link 2](https://diy-gyn.net/)
   3. Melanie Hoff & Dhruv Mehrotra, [Doppelcam](https://melanie-hoff.com/DOPPELCAM/)
@@ -27,9 +27,7 @@
   3. [Car Anti-sleeping Cat Lounge Device](http://www.instructables.com/id/Car-Anti-sleeping-Cat-Lounge-Device-Arduino-Projec/)
 
 * Stephanie -- [DJ Ardu-Ino WIP](https://github.com/chjno/MEDP349-Fall17/wiki/DJ-Ardu-Ino-WIP)
-
-[Arduino Tutorial](https://github.com/chjno/MEDP349-Fall17/wiki/FSR-Tutorial)
-
+  * [Arduino Tutorial](https://github.com/chjno/MEDP349-Fall17/wiki/FSR-Tutorial)
   1. [WW2 Tank Laser Tag Game](https://hackaday.io/project/27795-ww2-tank-laser-tag-game)
   2. [Starry Night Prom](https://create.arduino.cc/projecthub/MaddyMcGee/starry-night-prom-2eb206?ref=platform&ref_id=424_trending___&offset=68)
   3. [Laura: Emotional Compass Lamp](https://create.arduino.cc/projecthub/Tittiamo/laura-emotional-compass-lamp-a03288?ref=platform&ref_id=424_trending___&offset=66)
