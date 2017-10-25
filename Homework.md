@@ -47,10 +47,11 @@
 1. [GamePad](https://create.arduino.cc/projecthub/ashraf-nabil/gamepad-using-android-mobile-sensors-and-arduino-b0bf5c?ref=search&ref_id=video%20game&offset=0)
 2. [Humidity Sensor](https://www.hackster.io/techno_z/dht11-temperature-humidity-sensor-98b03b)
 3. [Hamster Tracker](https://www.hackster.io/peter-gullberg2/hamster-fitness-tracker-056d71)
+
 * Harris -- [Etch-A-Sketch](https://github.com/chjno/MEDP349-Fall17/wiki/Etch-a-Sketch)
-1.[https://create.arduino.cc/projecthub/KumarB/digital-voltmeter-with-arduino-nano-ce1f1b?ref=platform&ref_id=424_recent___&offset=5](Digital Voltmeter)
-2.[Arduino Piano](https://create.arduino.cc/projecthub/teo-zhi-yi/arduino-piano-e5de03?ref=platform&ref_id=424_trending___&offset=132)
-3.[arduino menu](https://create.arduino.cc/projecthub/ianabcumming/a-simple-arduino-menu-with-an-lcd-254080?ref=platform&ref_id=424_recent___&offset=7)
+ 1. [Digital Voltmeter](https://create.arduino.cc/projecthub/KumarB/digital-voltmeter-with-arduino-nano-ce1f1b?ref=platform&ref_id=424_recent___&offset=5), 
+2. [Arduino Piano](https://create.arduino.cc/projecthub/teo-zhi-yi/arduino-piano-e5de03?ref=platform&ref_id=424_trending___&offset=132)
+3. [arduino menu](https://create.arduino.cc/projecthub/ianabcumming/a-simple-arduino-menu-with-an-lcd-254080?ref=platform&ref_id=424_recent___&offset=7)
 ## Week 6
 * READ
   * Alexis Lloyd, [*If This Toaster Could Talk: Narratives in the age of the smart object*](https://www.theatlantic.com/technology/archive/2013/09/if-this-toaster-could-talk/279276/)
