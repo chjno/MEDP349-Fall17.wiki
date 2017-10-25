@@ -32,7 +32,7 @@
   2. [Starry Night Prom](https://create.arduino.cc/projecthub/MaddyMcGee/starry-night-prom-2eb206?ref=platform&ref_id=424_trending___&offset=68)
   3. [Laura: Emotional Compass Lamp](https://create.arduino.cc/projecthub/Tittiamo/laura-emotional-compass-lamp-a03288?ref=platform&ref_id=424_trending___&offset=66)
 
-*Paige -- [Knock Off Mario](https://github.com/chjno/MEDP349-Fall17/wiki/Knock-Off-Mario)
+* Paige -- [Knock Off Mario](https://github.com/chjno/MEDP349-Fall17/wiki/Knock-Off-Mario)
 1. [Cat Feeder](https://www.youtube.com/watch?v=7DwUOdvJp-8)
 2. [Reflection of the Age](https://www.youtube.com/watch?v=bmxp0x3KBHc)
 3. [Air Owl](https://create.arduino.cc/projecthub/oizom/airowl-know-what-you-breathe-9a7bf7?ref=platform&ref_id=424_trending__advanced_&offset=0)
