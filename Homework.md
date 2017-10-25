@@ -40,6 +40,11 @@
 * Emily -- 
 1. [Arduino Piano](https://create.arduino.cc/projecthub/teo-zhi-yi/arduino-piano-e5de03?ref=platform&ref_id=424_trending___&offset=132)
 
+* Beatrice --
+1. [GamePad](https://create.arduino.cc/projecthub/ashraf-nabil/gamepad-using-android-mobile-sensors-and-arduino-b0bf5c?ref=search&ref_id=video%20game&offset=0)
+2. [Humidity Sensor](https://www.hackster.io/techno_z/dht11-temperature-humidity-sensor-98b03b)
+3. [Hamster Tracker](https://www.hackster.io/peter-gullberg2/hamster-fitness-tracker-056d71)
+
 
 ## Week 6
 * READ
