@@ -14,6 +14,9 @@
 
 # October
 
+[Maritime Messaging](http://pioneerworks.org/programs/maritime-messaging-red-hook/)
+10/29 ferry rides from 10:25am-5:54pm
+
 [Radical Networks](http://radicalnetworks.org/)  
 10/19 - 10/22
 
