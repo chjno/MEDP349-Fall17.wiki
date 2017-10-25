@@ -38,7 +38,8 @@
 3. [Air Owl](https://create.arduino.cc/projecthub/oizom/airowl-know-what-you-breathe-9a7bf7?ref=platform&ref_id=424_trending__advanced_&offset=0)
 
 * Emily -- 
-1. [Arduino Piano](https://create.arduino.cc/projecthub/teo-zhi-yi/arduino-piano-e5de03?ref=platform&ref_id=424_trending___&offset=132)
+  1. [Arduino Piano](https://create.arduino.cc/projecthub/teo-zhi-yi/arduino-piano-e5de03?ref=platform&ref_id=424_trending___&offset=132)
+  2. [Virtual Color Mixer](https://www.arduino.cc/en/Tutorial/VirtualColorMixer)
 
 * Beatrice --
 1. [GamePad](https://create.arduino.cc/projecthub/ashraf-nabil/gamepad-using-android-mobile-sensors-and-arduino-b0bf5c?ref=search&ref_id=video%20game&offset=0)
