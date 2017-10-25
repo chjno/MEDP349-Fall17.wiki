@@ -37,6 +37,9 @@
 2. [Reflection of the Age](https://www.youtube.com/watch?v=bmxp0x3KBHc)
 3. [Air Owl](https://create.arduino.cc/projecthub/oizom/airowl-know-what-you-breathe-9a7bf7?ref=platform&ref_id=424_trending__advanced_&offset=0)
 
+* Emily -- 
+1. [Arduino Piano](https://create.arduino.cc/projecthub/teo-zhi-yi/arduino-piano-e5de03?ref=platform&ref_id=424_trending___&offset=132)
+
 
 ## Week 6
 * READ
