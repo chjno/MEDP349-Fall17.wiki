@@ -41,6 +41,7 @@
   1. [Arduino Piano](https://create.arduino.cc/projecthub/teo-zhi-yi/arduino-piano-e5de03?ref=platform&ref_id=424_trending___&offset=132)
   2. [Virtual Color Mixer](https://www.arduino.cc/en/Tutorial/VirtualColorMixer)
   3. [MOMA exhibit: Walking through water](https://www.youtube.com/watch?v=7cem71cR0S0)
+  4. [Arduino Dynamic Web Control](https://create.arduino.cc/projecthub/phpoc_man/arduino-dynamic-web-control-8da805?ref=tag&ref_id=remote%20control&offset=11)
 
 * Beatrice --
 1. [GamePad](https://create.arduino.cc/projecthub/ashraf-nabil/gamepad-using-android-mobile-sensors-and-arduino-b0bf5c?ref=search&ref_id=video%20game&offset=0)
