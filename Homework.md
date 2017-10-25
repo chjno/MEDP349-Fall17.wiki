@@ -2,6 +2,18 @@
 <a href="https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines">*** Documentation Guidelines ***</a>
 </h1>
 
+## Week 8
+* DO
+  * Serial Project Due: Make an interactive project that takes at least one input from the Arduino and produces some sort of output in p5.js using the Arduino's sensor data. Some examples include:
+    * Game + physical controller
+    * Musical instrument
+    * Visual art piece that reacts to the viewer
+
+  * Document your serial project in a new wiki page and post a link below
+
+### Your Homework
+* Chino -- [Cereal Project]()
+
 ## Week 7
 * DO
   * Start working on your serial project and come to class with a prototype that you can test on your classmates. This can be a p5 sketch, a physical interface, or both. We will spend part of next class discussing your ideas, user testing and providing feedback.
