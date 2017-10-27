@@ -8,8 +8,9 @@
     * Game + physical controller
     * Musical instrument
     * Visual art piece that reacts to the viewer
+      * Document your serial project in a new wiki page and post a link below
 
-  * Document your serial project in a new wiki page and post a link below
+  * Start thinking about your final project. The final is quite open ended but must involve some sort of physically interactive system that keeps the user engaged. There should be a clear input and output (unless lack of clarity is the point, in which case there should be good reason for it) and create an ongoing "conversation," as opposed to a "one-liner" project that does one thing without variation. The strongest interactions typically trigger outputs that are prompt and clearly mapped to the inputs.
 
 ### Your Homework
 * Chino -- [Cereal Project]()
