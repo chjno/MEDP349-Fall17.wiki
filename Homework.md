@@ -15,6 +15,7 @@
 
 ### Your Homework
 * Chino -- [Cereal Project]()
+* Paige -- [Don't Kill My Dog](https://github.com/chjno/MEDP349-Fall17/wiki/Don't-Kill-My-Dog)
 
 ## Week 7
 * DO
