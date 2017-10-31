@@ -3,3 +3,4 @@ My games revolves around moving my dog, Futress, with the buttons on my breadboa
 Here is my [game](http://alpha.editor.p5js.org/paigem/sketches/r1L5e4HR-). 
 
 Here is my setup : 
+![](https://image.ibb.co/e5gwhb/IMG_4977.jpg)
