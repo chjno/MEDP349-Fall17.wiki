@@ -20,6 +20,8 @@
 * Harris -- [Digital Etch a Sketch](https://github.com/chjno/MEDP349-Fall17/wiki/Digital-Etch-a-Sketch)
 * Beatrice -- [Pong Game](https://github.com/bviri/homework/wiki/Pong-Game)
 * Stephanie -- [Interactive Piet Mondrian](https://github.com/chjno/MEDP349-Fall17/wiki/Interactive-Piet-Mondrian)
+* james -- [cyanotype installation](https://github.com/chjno/MEDP349-Fall17/wiki/james'''''''serial-projectt''')
+
 
 ## Week 7
 * DO
