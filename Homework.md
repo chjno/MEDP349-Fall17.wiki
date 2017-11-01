@@ -19,6 +19,7 @@
 * Monica -- [Eye Dilation Simulator](https://github.com/chjno/MEDP349-Fall17/wiki/Eye-Dilation-Simulator), [Code](https://alpha.editor.p5js.org/monicaflores10/sketches/rkKi_ELRb)
 * Harris -- [Digital Etch a Sketch](https://github.com/chjno/MEDP349-Fall17/wiki/Digital-Etch-a-Sketch)
 * Beatrice -- [Pong Game](https://github.com/bviri/homework/wiki/Pong-Game)
+* Stephanie -- [Interactive Piet Mondrian](https://github.com/chjno/MEDP349-Fall17/wiki/Interactive-Piet-Mondrian)
 
 ## Week 7
 * DO
