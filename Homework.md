@@ -73,7 +73,7 @@
 * Raphael -- 
 1. [Robotic Piano](https://create.arduino.cc/projecthub/MoKo/arduino-controlled-piano-robot-pibot-641a06?ref=platform&ref_id=424_trending___&offset=7)
 2. [Tone Generator with Frequency Display](https://create.arduino.cc/projecthub/cronenborg/a-tone-generator-with-lcd-display-15012c?ref=tag&ref_id=audio&offset=18)
-3. [Alarm Clock](https://create.arduino.cc/projecthub/the-underdog/arduino-alarm-clock-3388b0?ref=tag&ref_id=audio&offset=23_
+3. [Alarm Clock](https://create.arduino.cc/projecthub/the-underdog/arduino-alarm-clock-3388b0?ref=tag&ref_id=audio&offset=23_)
 
 ## Week 6
 * READ
