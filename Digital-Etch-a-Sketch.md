@@ -3,3 +3,4 @@ I made a digital etch a sketch using p5 after being inspired by looking at the p
 ![](https://github.com/ThatGuyHarris2/stuff/blob/master/1508908438368837451566.jpg?raw=true)
 
 [Link to Code](https://github.com/ThatGuyHarris2/stuff/blob/master/etch-a-sketch)
+[Arduino Code](https://github.com/ThatGuyHarris2/stuff/blob/master/etch_a_sketch_input.ino)
