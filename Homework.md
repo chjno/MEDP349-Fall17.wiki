@@ -18,6 +18,7 @@
 * Paige -- [Don't Kill My Dog](https://github.com/chjno/MEDP349-Fall17/wiki/Don't-Kill-My-Dog)
 * Monica -- [Eye Dilation Simulator](https://github.com/chjno/MEDP349-Fall17/wiki/Eye-Dilation-Simulator), [Code](https://alpha.editor.p5js.org/monicaflores10/sketches/rkKi_ELRb)
 * Harris -- [Digital Etch a Sketch](https://github.com/chjno/MEDP349-Fall17/wiki/Digital-Etch-a-Sketch)
+* Beatrice -- [Pong Game](https://github.com/bviri/homework/wiki/Pong-Game)
 
 ## Week 7
 * DO
