@@ -69,6 +69,12 @@
  1. [Digital Voltmeter](https://create.arduino.cc/projecthub/KumarB/digital-voltmeter-with-arduino-nano-ce1f1b?ref=platform&ref_id=424_recent___&offset=5), 
 2. [Arduino Piano](https://create.arduino.cc/projecthub/teo-zhi-yi/arduino-piano-e5de03?ref=platform&ref_id=424_trending___&offset=132)
 3. [arduino menu](https://create.arduino.cc/projecthub/ianabcumming/a-simple-arduino-menu-with-an-lcd-254080?ref=platform&ref_id=424_recent___&offset=7)
+
+* Raphael -- 
+1. [Robotic Piano](https://create.arduino.cc/projecthub/MoKo/arduino-controlled-piano-robot-pibot-641a06?ref=platform&ref_id=424_trending___&offset=7)
+2. [Tone Generator with Frequency Display](https://create.arduino.cc/projecthub/cronenborg/a-tone-generator-with-lcd-display-15012c?ref=tag&ref_id=audio&offset=18)
+3. [Alarm Clock](https://create.arduino.cc/projecthub/the-underdog/arduino-alarm-clock-3388b0?ref=tag&ref_id=audio&offset=23_
+
 ## Week 6
 * READ
   * Alexis Lloyd, [*If This Toaster Could Talk: Narratives in the age of the smart object*](https://www.theatlantic.com/technology/archive/2013/09/if-this-toaster-could-talk/279276/)
