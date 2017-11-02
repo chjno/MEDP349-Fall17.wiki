@@ -5,8 +5,9 @@
 ## Week 9
 * DO
   * Come up with a proposal for your [final project](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Projects). It's okay if your idea isn't finalized or if you have a few ideas that you're deciding between. We'll spend time next class discussing them and giving each other feedback.
+    * Post your idea(s) in a new wiki page and add a link below.
 
-  * Post your idea(s) in a new wiki page and add a link below.
+  * If you didn't present your serial project last class, bring it in next class.
 
   * Do any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
 
