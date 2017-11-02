@@ -1,5 +1,3 @@
-# Final Projects
-
 Your final must be a physically interactive system that keeps the user engaged. There should be a clear input and output (unless lack of clarity is the point, in which case there should be good reason for it) and create an ongoing "conversation," as opposed to a "one-liner" project that does one thing without variation. The strongest interactions typically result in responses that are prompt and clearly mapped to the inputs.
 
 Your project should be more polished than a typical homework assignment and demonstrate your understanding of the underlying technology, but more importantly it should be functional and demonstrate a thoughtful and deliberately designed interaction. I care more about how compelling the interaction is than how pretty or technically advanced the project is.
