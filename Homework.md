@@ -2,6 +2,28 @@
 <a href="https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines">*** Documentation Guidelines ***</a>
 </h1>
 
+## Week 9
+* DO
+  * Come up with a proposal for your [final project](). It's okay if your idea isn't finalized or if you have a few ideas that you're deciding between. We'll spend time next class discussing them and giving each other feedback.
+
+  * Post your idea(s) in a new wiki page and add a link below.
+
+  * Do any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
+
+  * **Required:** Ask a question in the Github issues. This can be something you couldn't figure out how to do in your homework assignments and gave up on. Something you're still struggling to understand from class. Something you'd like to know how to do in p5.js or Arduino but have no idea how it would actually be done. etc.
+
+  * **Extra credit:** Send me an email with feedback about the course so far. Here are a few questions off the top of my head to get you started.
+    * How are you feeling?
+    * What do you like/dislike about the course?
+    * Which aspects of the course have been working/not working for you?
+    * Which specific topics/demos/assignments/etc. did you enjoy the most/least?
+    * What topics do you feel most/least comfortable with?
+    * What would you add or remove from the course?
+    * What kinds of supplies or resources would help you if they were available?
+
+### Your Homework
+* Chino -- [Final Project Proposal]()
+
 ## Week 8
 * DO
   * Serial Project Due: Make an interactive project that takes at least one input from the Arduino and produces some sort of output in p5.js using the Arduino's sensor data. Some examples include:
