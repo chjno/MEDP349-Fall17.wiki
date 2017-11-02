@@ -4,7 +4,7 @@
 
 ## Week 9
 * DO
-  * Come up with a proposal for your [final project](). It's okay if your idea isn't finalized or if you have a few ideas that you're deciding between. We'll spend time next class discussing them and giving each other feedback.
+  * Come up with a proposal for your [final project](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Projects). It's okay if your idea isn't finalized or if you have a few ideas that you're deciding between. We'll spend time next class discussing them and giving each other feedback.
 
   * Post your idea(s) in a new wiki page and add a link below.
 
