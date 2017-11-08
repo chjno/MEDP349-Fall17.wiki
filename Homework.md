@@ -46,7 +46,7 @@
 * Beatrice -- [Pong Game](https://github.com/bviri/homework/wiki/Pong-Game)
 * Stephanie -- [Interactive Piet Mondrian](https://github.com/chjno/MEDP349-Fall17/wiki/Interactive-Piet-Mondrian)
 * james -- [cyanotype installation,](https://github.com/chjno/MEDP349-Fall17/wiki/james'''''''serial-projectt''') [code](https://github.com/jchrzan/a/blob/master/cyanotype.js)
-
+* Emily -- [Piano Keys](https://github.com/chjno/MEDP349-Fall17/wiki/Piano-Keys)
 
 ## Week 7
 * DO
