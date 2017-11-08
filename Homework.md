@@ -25,6 +25,7 @@
 ### Your Homework
 * Chino -- [Final Project Proposal]()
 * Paige -- [Proposal for Final](https://github.com/chjno/MEDP349-Fall17/wiki/Proposal-for-Final)
+* Alex -- [Proposal](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Proposal_AlexP)
 
 ## Week 8
 * DO
