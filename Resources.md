@@ -18,3 +18,7 @@
 
 # Miscellaneous
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) - For formatting Github posts & comments
+
+# Hacker Spaces
+* [NYC Resistor](https://www.nycresistor.com/)
+* [Fat Cat Fab Lab](https://www.fatcatfablab.org/)
