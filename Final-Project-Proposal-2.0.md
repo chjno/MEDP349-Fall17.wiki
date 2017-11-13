@@ -2,12 +2,12 @@ For the final project, I plan to finish my game fully so it will be the way I en
 I guess my target audience is people who love dogs and want an easy and quick video game to play. I'm not trying to make a political statement or make an amazing game that no one has seen before. I can imagine this being a Tumblr meme or something that gets passed around the web for a short time. It would also be great to have the player, currently my dog, be able to be customized, meaning users could upload a photo of their own pet.  
 
 Supplies Needed:
--breadboard + Arduino
--sensors + buttons
+* breadboard + Arduino
+* sensors + buttons
 
 
 Timeline
-11/22 - Work on p5 code
-11/29 - Work on p5 code + controller
-12/6 - Work on controller 
-12/13 - Troubleshoot and make sure everything works!!
+* 11/22 - Work on p5 code
+* 11/29 - Work on p5 code + controller
+* 12/6 - Work on controller 
+* 12/13 - Troubleshoot and make sure everything works!!
