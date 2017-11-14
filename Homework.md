@@ -23,7 +23,7 @@
 
 ### Your Homework
 * Chino -- [Final Project Proposal]()
-*Michelle--[Final Project Proposal](https://github.com/chjno/MEDP349-Fall17.wiki.git)
+* Michelle--[Final Project Proposal](https://github.com/chjno/MEDP349-Fall17.wiki.git)
 
 ## Week 9
 * DO
