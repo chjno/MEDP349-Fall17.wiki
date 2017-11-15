@@ -1,0 +1,5 @@
+My final project will tie into the christmas theme, and I plan to have lights clipped or sewn to a cut-out tree cloth. My idea is that the interaction will be when people can go near the lights and these lights will sensor them and light up. I want it to be fun and I will try to explore more into it this week on how to advance that and if I should connect it to the pjs.5 as well with the sensor and everything. Depending on the sensitivity of the sensors, and if the person is really close, then it'll shine brighter, and dim if the object/person moves far away. 
+
+My target audience is basically anyone who wants to interact with these lights. 
+
+I think because of how hard the semester is for everyone, it would be great to end the class with a heart-warming feeling, and be excited for the Holidays! I am very family oriented, and I love gathering and doing fun festive stuff. So since the holiday season is right around the corner, I thought it would be an excellent idea to do something that involves lights! 
