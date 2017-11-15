@@ -27,6 +27,7 @@
 * Stephanie --[Final Project Proposal](https://github.com/chjno/MEDP349-Fall17/wiki/Submarine-Game)
 * Paige -- [Final Project Proposal 2.0](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Project-Proposal-2.0)
 * Alex -- [Final Project Proposal Sew](https://github.com/chjno/MEDP349-Fall17/wiki/Sew)
+* Emily -- [Final Project Proposal](https://github.com/chjno/MEDP349-Fall17/wiki/Holiday-lights)
 
 ## Week 9
 * DO
