@@ -31,5 +31,8 @@
 [Sonic Arcade: Shaping Space with Sound @ Museum of Arts and Design](http://madmuseum.org/sonic-arcade-shaping-space-with-sound)  
 9/14 - 2/25
 
+[MoMA: Thinking Machines: Art and Design in the Computer Age, 1959–1989](https://www.moma.org/calendar/exhibitions/3863?locale=en)
+through April 8, 2017
+
 [Future Textile Library](https://www.wearablemedia.studio/future-textile-library)  
 10/21 - 12/22
