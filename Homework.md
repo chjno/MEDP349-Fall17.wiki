@@ -25,6 +25,7 @@
 * Chino -- [Final Project Proposal]()
 * Michelle--[Final Project Proposal](https://github.com/chjno/MEDP349-Fall17/wiki/%5BFinal-Proposal%7D-Michelle)
 * Stephanie --[Final Project Proposal](https://github.com/chjno/MEDP349-Fall17/wiki/Submarine-Game)
+* Paige -- [Final Project Proposal 2.0](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Project-Proposal-2.0)
 
 ## Week 9
 * DO
