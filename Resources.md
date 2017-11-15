@@ -18,7 +18,7 @@
 
 # Miscellaneous
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) - For formatting Github posts & comments
-*[Inappropriate games: La Molle Industria](http://www.molleindustria.org/)
+* [Inappropriate games: La Molle Industria](http://www.molleindustria.org/)
 
 # Hacker Spaces
 * [NYC Resistor](https://www.nycresistor.com/)
