@@ -2,6 +2,37 @@
 <a href="https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines">*** Documentation Guidelines ***</a>
 </h1>
 
+## Week 11
+* DO
+  * **Final Project Update:** Based on the feedback you received in class, update your project description and project plan. Your description should answer the following questions:
+    * What is it?
+    * What does it do?
+    * How do you use it?
+    * How does it work?
+    * Who is your target audience?
+    * Where is this meant to be seen?
+    * Why are you interested in it?
+    * Why will other people be interested in it?
+
+    Your project plan should include the following:
+    * List of supplies
+    * System diagram showing technical components and signal flow
+    * Weekly timeline with **specific measurable goals**  
+        For example, say my project is using eye movements to control a thing.  
+        * By 11/22: Obtain and test parts. Make sure I'm getting good data from eye sensor and able to print it to the Arduino serial monitor. Make sure I can get "thing" to work.
+        * By 11/29: Control thing with potentiometer first as a proof of concept. Then connect thing to eye sensor and control thing with eye.
+        * By 12/6: Controlling thing with eye movements working. Start building helmet and enclosure for sensor and thing.
+        * By 12/13: Everything fully built and working. Documentation complete.
+
+  * Document whatever progress you make with your project and include that in your post. For example, if you bought parts, include photos/documentation/tutorials. If you build any prototypes, include code, photos, video, etc. I recommend starting small and building each component separately, and then combining them later once you have each individual part working.
+
+  * Come to class prepared to provide an update on your project. Come with questions for the class so we can help with whatever your trouble areas are.
+
+  * Extra Credit: See Week 9
+
+### Your Homework
+* Chino -- [Final Project Update]()
+
 ## Week 10
 * DO
   * **Final Project Proposal:** Decide on one idea for your final, post a description of it in a new wiki page and post a link to it below. Include a list of supplies needed, a system diagram showing the different technical components of the project and how they talk to each other (a rough sketch is fine), a timeline with goals for each week leading up to final presentations on December 13th. Here are some questions to get you going.
