@@ -8,7 +8,7 @@ Supplies Needed:
 
 Timeline:
 
-11/22 - Work on p5 code
-11/29 - Work on p5 code + controller
-12/6 - Work on controller
-12/13 - Troubleshoot, user test, and make sure everything works!!
+* 11/22 - Work on p5 code
+* 11/29 - Work on p5 code + controller
+* 12/6 - Work on controller
+* 12/13 - Troubleshoot, user test, and make sure everything works!!
