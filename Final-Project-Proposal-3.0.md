@@ -2,9 +2,9 @@ My game will consist of moving forward to avoid obstacles. I'm going to try and 
 
 Supplies Needed:
 
-breadboard + Arduino
-accelerometer
-dog toy
+* breadboard + Arduino
+* accelerometer
+* dog toy
 
 Timeline:
 
