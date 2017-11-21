@@ -33,6 +33,7 @@
 ### Your Homework
 * Chino -- [Final Project Update]()
 * Paige -- [Updated Final](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Project-Proposal-3.0)
+* Stephanie -- [Final Project Update](https://github.com/chjno/MEDP349-Fall17/wiki/Submarine-Game-Updated-Proposal)
 
 ## Week 10
 * DO
