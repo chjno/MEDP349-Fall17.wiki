@@ -12,7 +12,7 @@ Arduino
 
 Extra wood to build boxes, etc.
 
-**Timeline: **
+**Timeline:**
 
 Nov 22nd - Order all materials
 
