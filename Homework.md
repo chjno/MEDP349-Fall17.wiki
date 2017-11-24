@@ -34,7 +34,7 @@
 * Chino -- [Final Project Update]()
 * Paige -- [Updated Final](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Project-Proposal-3.0)
 * Stephanie -- [Final Project Update](https://github.com/chjno/MEDP349-Fall17/wiki/Submarine-Game-Updated-Proposal)
-
+* Emily -- [Final Project Update](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Project-Update)
 ## Week 10
 * DO
   * **Final Project Proposal:** Decide on one idea for your final, post a description of it in a new wiki page and post a link to it below. Include a list of supplies needed, a system diagram showing the different technical components of the project and how they talk to each other (a rough sketch is fine), a timeline with goals for each week leading up to final presentations on December 13th. Here are some questions to get you going.
