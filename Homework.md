@@ -2,6 +2,15 @@
 <a href="https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines">*** Documentation Guidelines ***</a>
 </h1>
 
+## Week 12
+* DO
+  * **User Testing:** Bring in a working prototype of your final project that you can test with your classmates. We will spend next class user Testing each project in pairs and providing feedback. This will work similarly to our playtesting class. You should have some aspect of your final project working at this point. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having.
+
+  * **Final Project Update:** Document any progress in a blog post, any issues you're having, any changes to your idea, next steps, etc.
+
+### Your Homework
+* Chino -- [Final Project Update 2]()
+
 ## Week 11
 * DO
   * **Final Project Update:** Based on the feedback you received in class, update your project description and project plan. Your description should answer the following questions:
@@ -35,6 +44,7 @@
 * Paige -- [Updated Final](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Project-Proposal-3.0)
 * Stephanie -- [Final Project Update](https://github.com/chjno/MEDP349-Fall17/wiki/Submarine-Game-Updated-Proposal)
 * Emily -- [Final Project Update](https://github.com/chjno/MEDP349-Fall17/wiki/Final-Project-Update)
+
 ## Week 10
 * DO
   * **Final Project Proposal:** Decide on one idea for your final, post a description of it in a new wiki page and post a link to it below. Include a list of supplies needed, a system diagram showing the different technical components of the project and how they talk to each other (a rough sketch is fine), a timeline with goals for each week leading up to final presentations on December 13th. Here are some questions to get you going.
