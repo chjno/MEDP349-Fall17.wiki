@@ -2,6 +2,11 @@
 <a href="https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines">*** Documentation Guidelines ***</a>
 </h1>
 
+## Week 13
+* DO
+  * Make significant progress on your final project as per your project plan. Ideally your project will be nearly done by next week so the following week you can focus on fine tuning/finishing touches as well as **documentation**. If you think you'll need office hours, schedule them sooner rather than later.
+  * Bring your supplies to class next week as we'll devote most of the class to workshopping your projects. If you don't have your sensors yet, make sure you have them for next week. Come with specific questions so we can make significant progress and boost you toward the finish line. My general advice to you is stop working on your software and start testing and building out your physical interface so if you run into trouble we can work on it next week in class. It'll be much more valuable for me to help with your hardware and circuits in person than your code, which is easier to troubleshoot remotely.
+
 ## Week 12
 * DO
   * **User Testing:** Bring in a working prototype of your final project that you can test with your classmates. We will spend next class user Testing each project in pairs and providing feedback. This will work similarly to our playtesting class. You should have some aspect of your final project working at this point. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having.
