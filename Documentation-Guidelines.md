@@ -5,9 +5,9 @@ Here are some documentation guidelines to keep in mind.
 ### The Final Product
 
 * What is it? What does it do?
-  * Include photos, videos, screen captures, etc.. If it's interactive, show the interaction with a video.
+  * **Required: Include photos, videos, screen captures, etc..** If it's interactive, show the interaction with a video.
 * How does it work?
-  * Include your circuit, technical diagrams, code snippets, etc.
+  * **Required: Include your circuit, technical diagrams, code snippets, etc.**
   * Code should be well-commented.
 
 ### Process
