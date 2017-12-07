@@ -2,6 +2,20 @@
 <a href="https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines">*** Documentation Guidelines ***</a>
 </h1>
 
+## Week 14
+* DO
+  * **Finish your final project!**
+  * **Document your final project!**  
+    This post should be more polished than your typical homework post and follow the [Documentation Guidelines](https://github.com/chjno/medp349-fall17/wiki/Documentation-Guidelines).
+  * **Show us your final project!**  
+    Bring your final project to class next week and be prepared to show and talk about it. Plan to spend about 5 minutes talking about your project, we'll spend a few minutes using/experiencing your project, and the rest of the time will be feedback/discussion. It's up to you whether you want to start with presenting your project or talking about it.
+    * There may be a few guest critics attending so make sure you're ready to talk about your projects to an audience who has no prior knowledge of your work.
+    * Feel free to bring a guest (one per student). Please reach out to me if you have any issues with this.
+
+
+### Your Homework
+* Chino -- [Super Special Ellipse Machine]()
+
 ## Week 13
 * DO
   * Make significant progress on your final project as per your project plan. Ideally your project will be nearly done by next week so the following week you can focus on fine tuning/finishing touches as well as **documentation**. If you think you'll need office hours, schedule them sooner rather than later.
