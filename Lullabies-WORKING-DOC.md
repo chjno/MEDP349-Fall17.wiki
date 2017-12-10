@@ -5,3 +5,10 @@ I sing lullabies to help you fall asleep. I sing with my needle. My mom sang wit
 
 Using a programmed Adafruit Circuit Playground with additional p5 code, I create a sound event that directly correlates to my actions sewing a super-soft sleep blanket. The piezo on the Circuit Playground is programmed to play syne waves at 50Hz or less which leads to a bug-like clicking. Paired with ambient night-life, forest sounds manipulated through p5 serial control, they create an electronic lullaby. The final, sewn object functions as a score for the piece.
 
+[video](https://photos.app.goo.gl/g6IQo3eVmMTXD7Py1)
+
+[code.ino](https://github.com/AlexPitre/small/blob/master/lullabies.ino)
+
+[code.js](https://github.com/AlexPitre/small/blob/master/lullabies.js)
+
+Next semester I will expand this project so that I can perform with it without needing to attach it to a computer, because that is the one thing I do not like. I also plan to add more elements for interaction. In some future iteration, I may add voice detection code so that it will respond to the story telling element I want to add to the performance. This final product turned out EXACTLY how I hoped and that always feels very nice.
