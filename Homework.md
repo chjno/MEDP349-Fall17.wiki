@@ -15,6 +15,7 @@
 
 ### Your Homework
 * Chino -- [Super Special Ellipse Machine]()
+* James -- [Mockingbird](https://github.com/chjno/MEDP349-Fall17/wiki/Mockingbird-(Final-Project))
 
 ## Week 13
 * DO
