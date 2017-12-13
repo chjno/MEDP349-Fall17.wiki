@@ -2,6 +2,7 @@ My final project is a game revolving around my dog, Futress. Users control her u
 
 There is a MPU-6050 sensor inside of the toy with a gyroscope. Connected to the Arduino and the p5 sketch, the gyroscope values are read and translated into up, down, left, and right. 
 This is the diagram I followed to set up the sensor:
+
 [](http://mobius.mabioca.com/images/hardware/arduino/p2/arduino_mpu6050.png)
 
 * [p5 code](http://alpha.editor.p5js.org/paigem/sketches/rJjOAYhWz)
