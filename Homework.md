@@ -17,6 +17,7 @@
 * Chino -- [Super Special Ellipse Machine]()
 * James -- [Mockingbird](https://github.com/chjno/MEDP349-Fall17/wiki/Mockingbird-(Final-Project))
 * Paige -- [Futress Dash](https://github.com/chjno/MEDP349-Fall17/wiki/Futress-Dash)
+* Harris -- [Pain Pong](https://github.com/chjno/MEDP349-Fall17/wiki/PAIN-PONG)
 
 ## Week 13
 * DO
