@@ -18,6 +18,7 @@
 * James -- [Mockingbird](https://github.com/chjno/MEDP349-Fall17/wiki/Mockingbird-(Final-Project))
 * Paige -- [Futress Dash](https://github.com/chjno/MEDP349-Fall17/wiki/Futress-Dash)
 * Harris -- [Pain Pong](https://github.com/chjno/MEDP349-Fall17/wiki/PAIN-PONG)
+* Michelle -- [""It's A Sign!" Machine."](https://github.com/chjno/MEDP349-Fall17/wiki/%22-%22It's-a-Sign!%22-Machine.%22)
 
 ## Week 13
 * DO
