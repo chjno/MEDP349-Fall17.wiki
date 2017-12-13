@@ -16,9 +16,10 @@ This version of my Message maker is very preliminary. I used a capacitive sensor
 
 [Video](https://vimeo.com/247217134)
 
+![](https://github.com/mhernandez688/MIchelle-Hernandez/blob/master/529fc73f757b7ff94f8b4567.jpg)
+
 
 ![](https://github.com/mhernandez688/MIchelle-Hernandez/blob/master/IMG_20171213_161714_184.jpg)
-![](https://github.com/mhernandez688/MIchelle-Hernandez/blob/master/529fc73f757b7ff94f8b4567.jpg)
 ![](https://github.com/mhernandez688/MIchelle-Hernandez/blob/master/IMG_20171213_151827_113.jpg)
 ![](https://github.com/mhernandez688/MIchelle-Hernandez/blob/master/IMG_20171213_151949_647.jpg)
 
