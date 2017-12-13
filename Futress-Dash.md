@@ -1,4 +1,4 @@
-![](https://preview.ibb.co/km4Jub/IMG_3419.jpg)
+![](https://preview.ibb.co/iaDxLG/IMG_3415.jpg)
 
 My final project is a game revolving around my dog, Futress. Users control her using her favorite toy as the controller; to move right tilt the toy to the right, to move up tilt the toy upwards, etc. The goal of the game is move forward and avoid obstacles, i.e. things Futress hates that will make you lose the game. There is no specific end of the game or way to win. Keeping track of and trying to beat your high score could be seen as "winning". 
 
