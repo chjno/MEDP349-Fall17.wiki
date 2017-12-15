@@ -21,6 +21,7 @@
 * Michelle -- [""It's A Sign!" Machine."](https://github.com/chjno/MEDP349-Fall17/wiki/%22-%22It's-a-Sign!%22-Machine.%22)
 * Alex P -- [Lullabies](https://github.com/chjno/MEDP349-Fall17/wiki/Lullabies)
 * Monica -- [Whack-A-Mole (Crack Attack)](https://github.com/chjno/MEDP349-Fall17/wiki/Whack-A-Mole-(Crack-Attack))
+* Stephanie -- [Submarine Escape](https://github.com/chjno/MEDP349-Fall17/wiki/Submarine-Escape)
 
 ## Week 13
 * DO
