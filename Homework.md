@@ -22,6 +22,7 @@
 * Alex P -- [Lullabies](https://github.com/chjno/MEDP349-Fall17/wiki/Lullabies)
 * Monica -- [Whack-A-Mole (Crack Attack)](https://github.com/chjno/MEDP349-Fall17/wiki/Whack-A-Mole-(Crack-Attack))
 * Stephanie -- [Submarine Escape](https://github.com/chjno/MEDP349-Fall17/wiki/Submarine-Escape)
+* Emily -- [Finding Christmas](https://github.com/chjno/MEDP349-Fall17/wiki/Finding-Christmas)
 
 ## Week 13
 * DO
